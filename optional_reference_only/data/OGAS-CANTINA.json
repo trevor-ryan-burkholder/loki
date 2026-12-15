@@ -1,0 +1,29 @@
+{
+  "branch_id": "OGAS-CANTINA",
+  "status": "paused",
+  "location": "Oga’s Cantina",
+  "world_local_time": null,
+  "characters": [
+    "Death",
+    "G-Man",
+    "Tony Stark",
+    "TRB"
+  ],
+  "established_events": [
+    "Tony reports rebuilt Galactic Starcruiser at 94%."
+  ],
+  "relationships": [],
+  "resources": [],
+  "objectives": [],
+  "unresolved_mysteries": [],
+  "character_knowledge": {},
+  "last_dialogue": null,
+  "pending_player_choice": "Who will captain its maiden voyage?",
+  "provenance": [
+    "OGAS_CANTINA.md"
+  ],
+  "adult_eligibility": "unverified",
+  "overlays": {
+    "mirror_spectrum": null
+  }
+}

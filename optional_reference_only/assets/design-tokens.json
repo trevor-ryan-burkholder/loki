@@ -1,0 +1,24 @@
+{
+  "name": "LOKI",
+  "colors": {
+    "void": "#090710",
+    "panel": "#151021",
+    "pink": "#FF268F",
+    "emerald": "#35F5B1",
+    "crimson": "#E53951",
+    "gold": "#D9B774",
+    "white": "#F8F3FF",
+    "muted": "#B5A9C5"
+  },
+  "typography": {
+    "display": "system sans-serif, bold",
+    "body": "system sans-serif"
+  },
+  "motifs": [
+    "diamond",
+    "infinity",
+    "branching tree",
+    "orbit"
+  ],
+  "source": "Original geometric assets generated for this package"
+}

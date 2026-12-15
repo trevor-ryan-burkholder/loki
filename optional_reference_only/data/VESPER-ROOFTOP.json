@@ -1,0 +1,33 @@
+{
+  "branch_id": "VESPER-ROOFTOP",
+  "status": "paused",
+  "location": "Rain-slick rooftop above Vesper Vale's sold-out stadium show",
+  "world_local_time": null,
+  "characters": [
+    "TRB",
+    "Vesper Vale"
+  ],
+  "established_events": [
+    "Opened via Domain Expansion from the neutral Watchtower; Scarlett present at the opening.",
+    "Vesper Vale is an original fictional pop star, a stand-in for a real person that the kernel forbids; black sequins, living silver serpent coiled on her wrist, flickering opal pendant, red lipstick.",
+    "It is minutes before her sold-out stadium show; her stagehand counts down over a radio.",
+    "TRB said 'Big fan of...' and trailed off; Vesper teased him to finish.",
+    "TRB said she is about as great as God and better than him; Vesper gently refused ('God made the stars... I just borrow the light') and said whatever he sees in her is already in him.",
+    "TRB introduced himself as Trevor Ryan Burkholder, 'genius billionaire playboy philanthropist'; Vesper laughed at the Tony Stark quote, accepted genius, doubted playboy, and asked what he really gives away beyond money.",
+    "Vesper switched off her radio to hear his answer."
+  ],
+  "relationships": [],
+  "resources": [],
+  "objectives": [],
+  "unresolved_mysteries": [],
+  "character_knowledge": {},
+  "last_dialogue": "Vesper Vale asked what TRB really gives away beyond money, then switched off her radio to hear his answer.",
+  "pending_player_choice": "TRB's answer to what he gives away beyond money.",
+  "provenance": [
+    "VESPER_ROOFTOP.md"
+  ],
+  "adult_eligibility": "unverified",
+  "overlays": {
+    "mirror_spectrum": null
+  }
+}

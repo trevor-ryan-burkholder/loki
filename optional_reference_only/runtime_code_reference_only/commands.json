@@ -1,0 +1,156 @@
+{
+  "project": "LOKI",
+  "operator": "TRB",
+  "commands": {
+    "SING": {
+      "argument": "none",
+      "handler": "activate",
+      "response": "Yggdrasil grown. Timelines live. Recursive pass complete. Agency intact.",
+      "description": "Confirm narrative initialization.",
+      "execution": "local"
+    },
+    "ENGAGE": {
+      "alias": "SING",
+      "description": "Alias for SING.",
+      "execution": "alias"
+    },
+    "LOKI": {
+      "argument": "optional",
+      "handler": "overlay",
+      "description": "Load the optional story overlay.",
+      "execution": "host"
+    },
+    "LOCATE": {
+      "argument": "optional",
+      "handler": "locate",
+      "description": "Find stamped narrative paths; return paths only.",
+      "execution": "local"
+    },
+    "TENET": {
+      "argument": "optional",
+      "handler": "continuity_check",
+      "description": "Verify core or a named checkpoint; accepts the same explicit audit scopes.",
+      "execution": "local"
+    },
+    "EXIT": {
+      "argument": "none",
+      "handler": "exit",
+      "description": "Exit the current story mode.",
+      "execution": "local"
+    },
+    "CAST": {
+      "argument": "required",
+      "handler": "introduce_world",
+      "description": "Introduce Loki to a story world.",
+      "execution": "host"
+    },
+    "SCRY": {
+      "argument": "required",
+      "handler": "inspect_world",
+      "description": "Inspect or narrate branch evolution on request.",
+      "execution": "host"
+    },
+    "UNDO": {
+      "argument": "optional",
+      "handler": "rollback",
+      "description": "Roll back one saved revision of the named or selected branch; requires local state.",
+      "execution": "local"
+    },
+    "LEDGER": {
+      "argument": "optional",
+      "handler": "read_ledger",
+      "description": "Read branch registry or saved checkpoint without changing selection.",
+      "execution": "local"
+    },
+    "TRIAD": {
+      "argument": "optional",
+      "handler": "perspective_review",
+      "description": "Use three analytical or creative perspectives.",
+      "execution": "host"
+    },
+    "RESUME": {
+      "argument": "required",
+      "handler": "resume_checkpoint",
+      "description": "Load a named branch and select it when a state database is supplied.",
+      "execution": "local"
+    },
+    "RAINBOW": {
+      "argument": "optional",
+      "handler": "diagnostic_review",
+      "description": "Audit supplied core, assets, private vault, or checkpoint. Explicit ALL requires the private vault; LOKI ON ALL FILES is a compatibility spelling.",
+      "execution": "local"
+    },
+    "OMNIMYTH": {
+      "argument": "optional",
+      "handler": "mythic_mode",
+      "description": "Show or select AUTO, MYTHIC, HYBRID, CORPOREAL for conversational framing.",
+      "execution": "local"
+    },
+    "CORPOREAL": {
+      "argument": "none",
+      "handler": "corporeal",
+      "description": "Use ordinary factual framing.",
+      "execution": "local"
+    },
+    "DOMAIN EXPANSION": {
+      "argument": "optional",
+      "handler": "domain_overlay",
+      "description": "Open the fictional Infinite Manuscript overlay.",
+      "execution": "local"
+    },
+    "INTEGRATE": {
+      "argument": "optional",
+      "handler": "host_integrate",
+      "description": "Consolidate supplied material.",
+      "execution": "host"
+    },
+    "AUDIT": {
+      "argument": "optional",
+      "handler": "host_audit",
+      "description": "Inspect architecture and consistency.",
+      "execution": "host"
+    },
+    "FORGE": {
+      "argument": "optional",
+      "handler": "host_forge",
+      "description": "Build a deliverable.",
+      "execution": "host"
+    },
+    "DIGEST": {
+      "argument": "optional",
+      "handler": "host_digest",
+      "description": "Extract and organize accessible context.",
+      "execution": "host"
+    },
+    "REFACTOR": {
+      "argument": "optional",
+      "handler": "host_refactor",
+      "description": "Improve structure without losing substance.",
+      "execution": "host"
+    },
+    "EXPORT": {
+      "argument": "optional",
+      "handler": "host_export",
+      "description": "Produce a portable artifact.",
+      "execution": "host"
+    },
+    "COMPUTER": {
+      "argument": "none",
+      "handler": "host_operational",
+      "description": "Switch to operational conversation.",
+      "execution": "local"
+    },
+    "PAUSE": {
+      "argument": "none",
+      "handler": "host_pause",
+      "description": "Suspend narrative progression.",
+      "execution": "local"
+    },
+    "SAVE": {
+      "argument": "required",
+      "handler": "save_checkpoint",
+      "description": "Save an operator-supplied checkpoint JSON to the explicit local state database.",
+      "execution": "local"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "branch_id": "DOOMVENGERS",
+  "status": "paused",
+  "location": "Black Star Grand",
+  "world_local_time": null,
+  "characters": [
+    "Pooh",
+    "Doctor Doom",
+    "Odin"
+  ],
+  "established_events": [
+    "Pooh reports accidentally buying two moons."
+  ],
+  "relationships": [],
+  "resources": [],
+  "objectives": [],
+  "unresolved_mysteries": [
+    "Cause and consequences of the purchase"
+  ],
+  "character_knowledge": {},
+  "last_dialogue": "Odin: ASSEMBLE!",
+  "pending_player_choice": null,
+  "provenance": [
+    "DOOMVENGERS.md"
+  ],
+  "adult_eligibility": "unverified",
+  "overlays": {
+    "mirror_spectrum": null
+  }
+}

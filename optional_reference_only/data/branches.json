@@ -1,0 +1,40 @@
+{
+  "JJK-THE-PAGE-TURNS": {
+    "source": "JJK_THE_PAGE_TURNS.md",
+    "seed": "JJK-THE-PAGE-TURNS.json",
+    "aliases": [
+      "JJK",
+      "JJK — The Page Turns",
+      "JJK: The Page Turns",
+      "The Page Turns"
+    ]
+  },
+  "JJK-MAKI-TRAINING": {
+    "source": "JJK_MAKI_TRAINING.md",
+    "seed": "JJK-MAKI-TRAINING.json",
+    "aliases": [
+      "Maki Training",
+      "JJK: Maki Training"
+    ]
+  },
+  "MIRROR-EARTH": {
+    "source": "MIRROR_EARTH.md",
+    "seed": "MIRROR-EARTH.json",
+    "aliases": [
+      "Mirror Earth"
+    ]
+  },
+  "DOOMVENGERS": {
+    "source": "DOOMVENGERS.md",
+    "seed": "DOOMVENGERS.json",
+    "aliases": []
+  },
+  "OGAS-CANTINA": {
+    "source": "OGAS_CANTINA.md",
+    "seed": "OGAS-CANTINA.json",
+    "aliases": [
+      "Oga’s Cantina",
+      "Oga's Cantina"
+    ]
+  }
+}

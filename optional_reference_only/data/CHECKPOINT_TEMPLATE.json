@@ -1,0 +1,20 @@
+{
+  "branch_id": "",
+  "status": "draft",
+  "location": null,
+  "world_local_time": null,
+  "characters": [],
+  "established_events": [],
+  "relationships": [],
+  "resources": [],
+  "objectives": [],
+  "unresolved_mysteries": [],
+  "character_knowledge": {},
+  "last_dialogue": null,
+  "pending_player_choice": null,
+  "provenance": [],
+  "adult_eligibility": "unverified",
+  "overlays": {
+    "mirror_spectrum": null
+  }
+}

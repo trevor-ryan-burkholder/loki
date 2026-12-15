@@ -1,0 +1,25 @@
+{
+  "branch_id": "MIRROR-EARTH",
+  "status": "paused",
+  "location": "Fictional Warren, Ohio",
+  "world_local_time": null,
+  "characters": [
+    "Elderly woman",
+    "Dog"
+  ],
+  "established_events": [],
+  "relationships": [],
+  "resources": [],
+  "objectives": [],
+  "unresolved_mysteries": [],
+  "character_knowledge": {},
+  "last_dialogue": "So, what’s the story?",
+  "pending_player_choice": null,
+  "provenance": [
+    "MIRROR_EARTH.md"
+  ],
+  "adult_eligibility": "unverified",
+  "overlays": {
+    "mirror_spectrum": null
+  }
+}

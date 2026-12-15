@@ -1,0 +1,8 @@
+# Consolidation decisions
+- Use LOKI only as current name; keep historical versions in reference provenance.
+- Use Loki v8.1 kernel and I2 substantive 25-module reference, not Loki placeholder files. Preserve historical source text without activating conflicting directives.
+- Historical source material was kept in a separate private archive that is not part of this project. Raw archive text and media were inventoried and hashed, not individually semantically reviewed or visually classified. No explicit material is promoted into active prompts. No public distribution performed.
+- SING exact wording follows current project instruction; legacy wording and banners remain historical. TENET accepts optional checkpoint target as prior runtime behavior intended. OMNIMYTH and CORPOREAL added based on recovered prior decisions.
+- Reconstructed Batman fallback is explicitly new; original specification not established. No live provider federation, external research refresh, or account-level memory change.
+- Six separate paused checkpoints; no fabricated transitions. The sixth, VESPER_ROOFTOP (v8.3), was added from the operator's 2026-12-13 session notes. Vesper Vale is an original fictional stand-in, not a real person.
+- v9.0 (operator brief, 2026-12-14): the Nature Clause sits at the top of the kernel (Lokis are never evil; evil is only a fall arc the operator names). Priority ladder: safety locks and boundaries > operator > Nature Clause > story > style. Kernel hard cap 10,000 bytes; detail lives in reference files. Discord rules the runtime cannot enforce by config are written as behaviour rules and labeled as such in DISCORD_OPS.md. v8.3 is kept as the rollback copy.

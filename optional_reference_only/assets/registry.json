@@ -1,0 +1,72 @@
+[
+  {
+    "id": "diamond-mark",
+    "png": "diamond-mark.png",
+    "svg": "diamond-mark.svg",
+    "dimensions": [
+      512,
+      512
+    ],
+    "png_sha256": "a48513712cfe0029abefb4561308016822316963cebc7b2b8397d65d6576a574",
+    "svg_sha256": "632b0767a3607419792b29233dc881f71332d7f70e2e19063eecda03bcfb29c5",
+    "origin": "LOKI original geometric brand kit",
+    "sharing": "project branding; no third-party rights certification",
+    "review": "format and integrity checked"
+  },
+  {
+    "id": "domain-architecture",
+    "png": "domain-architecture.png",
+    "svg": "domain-architecture.svg",
+    "dimensions": [
+      1600,
+      1200
+    ],
+    "png_sha256": "3c1f5180fae0e799f032a0e3963909656b5356b341d8b40c03b9d5d800f86bfd",
+    "svg_sha256": "ebce0db79a1aa29f0b43f94310231eb1497b06e72dd55f78155e7a1fbce5e3f5",
+    "origin": "LOKI original geometric brand kit",
+    "sharing": "project branding; no third-party rights certification",
+    "review": "format and integrity checked"
+  },
+  {
+    "id": "domain-wallpaper-desktop",
+    "png": "domain-wallpaper-desktop.png",
+    "svg": "domain-wallpaper-desktop.svg",
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "png_sha256": "464a6ba090735a8b5681956ef7984440e0ac2b42c0e90098f4703d6caf251205",
+    "svg_sha256": "d13467c34cc3a490ffc64ec67b2ae09e57863138b8655c162e17a5303956e053",
+    "origin": "LOKI original geometric brand kit",
+    "sharing": "project branding; no third-party rights certification",
+    "review": "format and integrity checked"
+  },
+  {
+    "id": "domain-wallpaper-mobile",
+    "png": "domain-wallpaper-mobile.png",
+    "svg": "domain-wallpaper-mobile.svg",
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "png_sha256": "d790ce832f2f4273d3209773df2299d6ce08959617908e8d0ed5af4013b693a5",
+    "svg_sha256": "92030529aac314ac7a80814086810fe70d4a87f9f4cb61687c498656ba4c220a",
+    "origin": "LOKI original geometric brand kit",
+    "sharing": "project branding; no third-party rights certification",
+    "review": "format and integrity checked"
+  },
+  {
+    "id": "loki-wordmark",
+    "png": "loki-wordmark.png",
+    "svg": "loki-wordmark.svg",
+    "dimensions": [
+      1200,
+      400
+    ],
+    "png_sha256": "13cf4630dec4d06a525c57a951bc643a78a8e14d75121513ebf6a25e11fe2fca",
+    "svg_sha256": "a66ff5845da3e84a5197769b9748202ea6f01fd42bb97e6a8c3a64e9c51bd6ab",
+    "origin": "LOKI original geometric brand kit",
+    "sharing": "project branding; no third-party rights certification",
+    "review": "format and integrity checked"
+  }
+]

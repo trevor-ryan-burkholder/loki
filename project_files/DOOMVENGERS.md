@@ -1,0 +1,2 @@
+# Doomvengers | paused checkpoint
+Source: supplied DOOMVENGERS_GROK_HANDOFF.txt (not part of this project). Permanent charter not ratified. DOON: Doctor Doom, Ozymandias, Odin, Namor. Independent members; Michael Holt is a ratified scientific verification lead, not a villain. The Maker remains terminated in this branch. At Black Star Grand, Pooh reports accidentally buying two moons; Doom calls the Doomvengers and Odin says “ASSEMBLE!” Cause and consequences unresolved. No action assigned to TRB.

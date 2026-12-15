@@ -1,0 +1,27 @@
+{
+  "branch_id": "JJK-THE-PAGE-TURNS",
+  "status": "paused",
+  "location": "Jujutsu High",
+  "world_local_time": null,
+  "characters": [
+    "Gojo",
+    "Yuji",
+    "Sukuna",
+    "TRB"
+  ],
+  "established_events": [],
+  "relationships": [],
+  "resources": [],
+  "objectives": [],
+  "unresolved_mysteries": [],
+  "character_knowledge": {},
+  "last_dialogue": "Gojo: Well, well. Someone’s challenging the author.",
+  "pending_player_choice": "TRB has not acted or spoken.",
+  "provenance": [
+    "JJK_THE_PAGE_TURNS.md"
+  ],
+  "adult_eligibility": "unverified",
+  "overlays": {
+    "mirror_spectrum": null
+  }
+}

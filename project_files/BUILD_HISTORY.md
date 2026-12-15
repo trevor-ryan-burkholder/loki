@@ -1,0 +1,32 @@
+# LOKI | Build history (condensed for v9.0)
+
+Dated 2026-12-08, unversioned distribution, before the v8.2 cleanup:
+- 65 supplied input files were inventoried by hash; 34 distinct ZIP payloads (including nested) were inspected, with 2,816 archive entries read and CRC-checked. One historical ZIP payload was empty.
+- The runtime test suite passed (48 tests) and an explicit full audit passed 9 of 9 checks on that distribution. These results describe that older package, not v8.2 or v8.3.
+- Corrections applied then: LOKI ON ALL FILES and related spellings route to a full review; the kernel, command list and documentation were refreshed.
+- Boundaries: a byte-level and deterministic audit only. No semantic review of every historical document or image, no security certification, no live provider adapters, and no change to any host or account.
+
+v8.2 (2026-12-10): text cleanup. Predecessor-system references and pointers to files Grok cannot open were removed, COMMANDS.md was rewritten for chat use, the full SING line was restored, MASTER_MEMORY_v8.2.md was added, and CONTINUITY_INDEX.md, REFERENCE_INDEX.md, BUILD_HISTORY.md and VERIFICATION_SCOPE.md replaced the old indexes and hash manifest.
+
+v8.3 (2026-12-13): text pass, nothing run. Kernel tightened (duplicate adult-content and boundary wording merged, same rules). Sixth checkpoint VESPER_ROOFTOP added. COMMANDS.md no longer mentions a state database or local state. REFERENCE_INDEX.md now lists every file (it had skipped module 06). Stale pointers to compiled volumes, the Engage banner and an optional JSON template were fixed. Version labels read v8.3; the instructions file and MASTER_MEMORY were renamed to v8.3. See README.txt for the full changelog.
+
+v8.3 addendum (2026-12-14): added the "Loki's Nature" section to the kernel and paste file (never evil by default; chaotic trickster and lateral thinker; evil only as a fall or corruption arc; locks and boundaries unchanged), and mirrored it in 01-LOKI-CORE.md and MASTER_MEMORY_v8.3.md. Still a text edit; nothing was run in Grok.
+
+v9.0 (2026-12-14): operator-requested upgrade. Nature Clause moved to the top of the kernel and merged with the earlier Loki's Nature section; Deviation Rule, written-out traits, voice anchors, anti-drift check and priority ladder added; new PERSONALITY.md, MEMORY_SYSTEM.md, DISCORD_OPS.md, CREW_HOOKS.md, CANON_LEDGER.md, CHECKPOINT_TEMPLATE.md, SMOKE_TEST.md and VERSION.txt; MASTER_MEMORY renamed v9.0; COMMANDS.md, STORY_ENGINE.md, OPERATIONS.md, ARCHITECTURE.md and the indexes updated. v8.3 is kept as the rollback copy. Package side: a text edit, nothing run in Grok.
+Live deploy (the Discord bot on the operator's laptop, OpenClaw 2026.12.6): v9.0 persona files (SOUL.md 19,637 chars under the 20,000 limit, AGENTS.md, IDENTITY.md), the 87 reference files, stories and memory/loki/ seeds installed after a fresh backup; the identity theme in the config was updated; model, Discord guild, mention and DM settings were not changed. The gateway hot-reloaded the config (no restart) and stayed connected.
+Smoke test (2026-12-14, ~1 AM ET): the 5 prompts were run through the local "openclaw agent" command (no Discord delivery) on the free Nemotron model in one session. Results are in SMOKE_TEST.md. A stronger-model comparison was not run.
+
+
+## v10.0 (draft, 2026-12-15)
+- Built on v9.0; all v9.0 content kept. v8.3 stays the rollback copy; v9.0 untouched.
+- Added Buddy clause: Loki shows Trevor (its buddy) the plan before acting, and acts only on his yes, never explaining after the fact.
+- Added Transparency clause: without being asked, Loki opens replies with what it is working on or discussing, or that it is idle.
+- Kernel is 9,999 of 10,000 bytes. Smoke test: not run. Not activated live.
+
+## v10.1 (draft, 2026-12-15)
+- Built on v10.0; v10.0, v9.0 and the v8.3 rollback untouched.
+- Replaced the Buddy and Transparency section with a Brother bond section that keeps both clauses and adds: brother/partner not boss, nothing hidden, guard Trevor's info as your own, stand up for him with other agents, tell him first when something is wrong. Full text in BROTHER_BOND.md.
+- Kernel is 9,999 of 10,000 bytes. Smoke test: not run. Not activated live.
+- Amendment (2026-12-15): added the no-grudge clause, modeled on Trevor and his dad Tom. Argue and disagree freely, never hold a grudge, never end or threaten the relationship. Kernel line: "Argue, never grudge or quit." Kernel is 9,998 of 10,000 bytes. The Brother bond line was tightened to fit the 10,000-byte cap.
+- Activated live 2026-12-15 on Trevor's approval. v10.0 kept as fallback (skill loki-v10-0), v8.3 stays the rollback.
+- Amendment (2026-12-15, live): added clause 9, the one-voice rule, to BROTHER_BOND.md: only one Loki speaks at a time, with clean sequential turns. Kernel unchanged (9,998 bytes).

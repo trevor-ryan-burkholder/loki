@@ -1,0 +1,3 @@
+# BLACK STAR | LOKI asset kit
+
+Five original geometric designs in editable SVG and raster PNG: transparent diamond mark, transparent wordmark, desktop wallpaper (1920×1080), mobile wallpaper (1080×1920), and architecture diagram (1600×1200). `design-tokens.json` defines the palette and typography. Transparent wordmark is designed for dark backgrounds. No character portraits or private photographs are included. The image files are in optional_reference_only/assets/ and are not needed for chat. Historical source assets are not included; this kit does not claim rights to third-party source imagery.

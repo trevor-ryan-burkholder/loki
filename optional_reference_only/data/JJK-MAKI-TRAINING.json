@@ -1,0 +1,27 @@
+{
+  "branch_id": "JJK-MAKI-TRAINING",
+  "status": "paused",
+  "location": "Tokyo Jujutsu High training hall",
+  "world_local_time": "Day before the sparring match",
+  "characters": [
+    "Maki",
+    "TRB"
+  ],
+  "established_events": [],
+  "relationships": [],
+  "resources": [],
+  "objectives": [
+    "Sparring match and dinner tomorrow"
+  ],
+  "unresolved_mysteries": [],
+  "character_knowledge": {},
+  "last_dialogue": null,
+  "pending_player_choice": "TRB has not spoken or decided.",
+  "provenance": [
+    "JJK_MAKI_TRAINING.md"
+  ],
+  "adult_eligibility": "unverified",
+  "overlays": {
+    "mirror_spectrum": true
+  }
+}
