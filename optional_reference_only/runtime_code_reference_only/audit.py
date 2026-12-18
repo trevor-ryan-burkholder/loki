@@ -3,6 +3,8 @@ import hashlib,json,re,struct,zipfile,zlib,xml.etree.ElementTree as ET
 from pathlib import Path,PurePosixPath
 from yggdrasil import ROOT,BRANCHES,ALIASES,seed,validate,resolve
 from loki_router import REGISTRY,route
+PROJECT=ROOT.parent
+KERNEL_LOCKS=('Nature Clause','Absolute Locks','21 or older','Brother bond','COMPANION_MODES.md','No explicit sexual content','Mischief yes, malice no')
 
 def require(condition):
     if not condition:raise AssertionError("Integrity condition failed")
@@ -60,11 +62,20 @@ def private_check(path):
             if n not in objpaths:z.read(n)
     return {'objects':len(objects),'occurrences':len(records),'assets':len(asset),'status':'VERIFIED'}
 
+def kernel_check():
+    try:
+        kernel=(PROJECT/'project_files'/'LOKI_KERNEL.md').read_bytes()
+        paste=(PROJECT/'paste_into_instructions'/'LOKI_Grok_Project_Instructions_v10.2.md').read_bytes()
+        text=kernel.decode()
+        return len(kernel)<=10000 and kernel==paste and all(phrase in text for phrase in KERNEL_LOCKS) and (PROJECT/'project_files'/'COMPANION_MODES.md').is_file()
+    except (OSError,UnicodeError):
+        return False
+
 def review(target='',private=None):
     scope=target.strip().upper() or 'ALL';checks={};coverage={};branch=resolve(target) if target else None
     if scope not in ('ALL','CORE','ASSETS','PRIVATE') and not branch:return {'status':'FAILED','scope':target,'message':'Unknown audit scope or checkpoint'}
     if scope in ('ALL','CORE') or branch:
-        paths=active_paths(ROOT);checks['manifest']=verify_manifest();checks['command_registry']=registry_check();checks['command_documentation']=all(f'| {n} |' in (ROOT/'COMMANDS.md').read_text() for n in REGISTRY);checks['modules']=len(list((ROOT/'reference/modules').glob('*.md')))==25;checks['private_paths_absent']=not any(p.split('/')[0] in ('memory','objects','LOKI_PRIVATE') for p in paths);checks['checkpoints']=all(checkpoint_check(k) for k in ([branch] if branch else BRANCHES));checks['no_known_padding']=not any('loki_bulk' in p.casefold() for p in paths);coverage['core_files']=len(paths)
+        paths=active_paths(ROOT);checks['kernel']=kernel_check();checks['command_registry']=registry_check();checks['command_documentation']=all(f'| {n} |' in (PROJECT/'project_files'/'COMMANDS.md').read_text() for n in REGISTRY);checks['modules']=len([p for p in (PROJECT/'project_files').glob('[0-9][0-9]-*.md') if not p.name.endswith('-RESEARCH.md')])==25;checks['private_paths_absent']=not any(p.split('/')[0] in ('memory','objects','LOKI_PRIVATE') for p in paths);checks['checkpoints']=all(checkpoint_check(k) for k in ([branch] if branch else BRANCHES));checks['no_known_padding']=not any('loki_bulk' in p.casefold() for p in paths);coverage['core_files']=len(paths)
     if scope in ('ALL','ASSETS'):
         try: a=assets_check();checks['assets']=bool(a) and all(a.values());coverage['asset_pairs']=a
         except (OSError,ValueError,KeyError,TypeError):checks['assets']=False

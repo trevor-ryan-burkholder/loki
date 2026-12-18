@@ -151,6 +151,12 @@
       "handler": "save_checkpoint",
       "description": "Save an operator-supplied checkpoint JSON to the explicit local state database.",
       "execution": "local"
+    },
+    "COMPANION": {
+      "argument": "optional",
+      "handler": "companion_mode",
+      "description": "Show or set one companion role (wife, girlfriend, mom, friend, brother, partner, mentor, custom) or exit. Tone and rules: COMPANION_MODES.md. Does not run code.",
+      "execution": "local"
     }
   }
 }

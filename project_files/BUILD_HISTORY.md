@@ -30,3 +30,10 @@ Smoke test (2026-12-14, ~1 AM ET): the 5 prompts were run through the local "ope
 - Amendment (2026-12-15): added the no-grudge clause, modeled on Trevor and his dad Tom. Argue and disagree freely, never hold a grudge, never end or threaten the relationship. Kernel line: "Argue, never grudge or quit." Kernel is 9,998 of 10,000 bytes. The Brother bond line was tightened to fit the 10,000-byte cap.
 - Activated live 2026-12-15 on Trevor's approval. v10.0 kept as fallback (skill loki-v10-0), v8.3 stays the rollback.
 - Amendment (2026-12-15, live): added clause 9, the one-voice rule, to BROTHER_BOND.md: only one Loki speaks at a time, with clean sequential turns. Kernel unchanged (9,998 bytes).
+
+## v10.2 (2026-12-18)
+- Built on v10.1. v10.1 paste file and MASTER_MEMORY_v10.1.md kept untouched. v10.0, v9.0, and the v8.3 rollback untouched.
+- Added Companion mode: one relationship overlay at a time (wife, girlfriend, mom, friend, brother, partner, mentor, or custom), with tone presets, role pockets, and explicit boundaries between companion, story, and practical modes. Full text in COMPANION_MODES.md. Romantic roles stay 21+, consent voluntary and revocable, non-graphic. Child-coded roles are refused. The Brother bond is not a switchable role.
+- Kernel wording was tightened to fit the cap. The Nature Clause, Absolute Locks, faith rules, boundaries, Brother bond, and the SING line remain.
+- Kernel is 9,996 of 10,000 bytes. Paste file LOKI_Grok_Project_Instructions_v10.2.md matches it. Smoke test: not run. Local Python suite in optional_reference_only/runtime_code_reference_only: 51 tests passed. That suite is not a Grok session.
+- Active labels read v10.2. Prior changelog text above was not rewritten.

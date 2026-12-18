@@ -1,3 +1,5 @@
+LOKI v10.2 (2026-12-18), built on v10.1. New: Companion mode (see project_files/COMPANION_MODES.md): one relationship overlay at a time, with tone presets and separate companion, story, and practical modes. Romantic roles stay 21+, revocable, and non-graphic. Instructions file: paste_into_instructions/LOKI_Grok_Project_Instructions_v10.2.md. The v10.1 paste file and MASTER_MEMORY_v10.1.md are kept. v8.3 is the rollback. Kernel 9,996 of 10,000 bytes. Smoke test: not run.
+
 LOKI v10.1 DRAFT (2026-12-15), built on v10.0. New: Brother bond section (see BROTHER_BOND.md). Instructions file: paste_into_instructions/LOKI_Grok_Project_Instructions_v10.1.md. Not live yet; v8.3 is the rollback.
 
 LOKI v10.0 DRAFT (2026-12-15), built on v9.0. New: Buddy and Transparency clauses (see BUILD_HISTORY.md). Instructions file: paste_into_instructions/LOKI_Grok_Project_Instructions_v10.0.md. Not live yet; v8.3 is the rollback.

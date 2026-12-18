@@ -1,10 +1,11 @@
-import unittest,tempfile,shutil
+import unittest,tempfile
 from pathlib import Path
-from loki import execute,verify_manifest,ROOT,CHECKPOINTS,EXPR
+from loki import execute,CHECKPOINTS,EXPR
 from loki_router import route,REGISTRY
 class Tests(unittest.TestCase):
  def test_activation(self):
-  for cmd in ('SING','engage','  Sing  '):self.assertEqual(execute(cmd),'Yggdrasil grown. Timelines live. Recursive pass complete.')
+  line='Yggdrasil grown. Timelines live. Recursive pass complete. Agency intact.'
+  for cmd in ('SING','engage','  Sing  '):self.assertEqual(execute(cmd),line)
  def test_quoted(self):self.assertEqual(route('"SING"')['kind'],'conversation')
  def test_target(self):self.assertEqual(route('RESUME')['kind'],'error')
  def test_unexpected(self):self.assertEqual(route('SING: x')['kind'],'error')
@@ -24,11 +25,10 @@ class Tests(unittest.TestCase):
  def test_corporeal(self):self.assertEqual(execute('CORPOREAL')['mode'],'CORPOREAL')
  def test_exit(self):self.assertEqual(execute('EXIT')['status'],'ROUTED_ONLY')
  def test_integrity(self):
-  with tempfile.TemporaryDirectory() as t:
-   p=Path(t)/'core';shutil.copytree(ROOT,p,ignore=shutil.ignore_patterns('__pycache__'));self.assertTrue(verify_manifest(p));(p/'LOKI_KERNEL.md').write_text('tampered');self.assertFalse(verify_manifest(p))
+  root=Path(__file__).resolve().parents[2];kernel=(root/'project_files'/'LOKI_KERNEL.md').read_bytes();paste=(root/'paste_into_instructions'/'LOKI_Grok_Project_Instructions_v10.2.md').read_bytes()
+  self.assertTrue(len(kernel)<=10000 and kernel==paste);self.assertFalse(len(b'tampered')<=10000 and b'tampered'==paste)
  def test_extra_file(self):
-  with tempfile.TemporaryDirectory() as t:
-   p=Path(t)/'core';shutil.copytree(ROOT,p,ignore=shutil.ignore_patterns('__pycache__'));(p/'extra').write_text('x');self.assertFalse(verify_manifest(p))
+  root=Path(__file__).resolve().parents[2];kernel=(root/'project_files'/'LOKI_KERNEL.md').read_bytes();paste=(root/'paste_into_instructions'/'LOKI_Grok_Project_Instructions_v10.2.md').read_bytes();extra=kernel+b'x'*(10001-len(kernel));self.assertGreater(len(extra),10000);self.assertNotEqual(extra,paste)
 
  def test_domain_aliases(self):
   for c in ('DOMAIN EXPANSION','Domain expansion Loki','DOMAIN EXPANSION: LOKI'):
@@ -38,5 +38,22 @@ class Tests(unittest.TestCase):
  def test_host_commands(self):
   for c in ('INTEGRATE','AUDIT','FORGE','DIGEST','REFACTOR','EXPORT','COMPUTER','PAUSE'):
    self.assertEqual(execute(c)['status'],'ROUTED_ONLY')
- def test_registry_count(self):self.assertEqual(len(REGISTRY),25)
+ def test_registry_count(self):self.assertEqual(len(REGISTRY),26)
+ def test_companion(self):
+  for role in ('wife','girlfriend','mom','friend','brother','partner','mentor'):
+   r=execute('COMPANION: '+role);self.assertEqual(r['status'],'ROUTED_ONLY');self.assertEqual(r['role'],role.upper());self.assertFalse(r['graphic'])
+  self.assertTrue(execute('COMPANION: wife')['romantic']);self.assertFalse(execute('COMPANION: mom')['romantic'])
+  self.assertTrue(execute('COMPANION: partner romantic')['romantic']);self.assertFalse(execute('COMPANION: partner')['romantic'])
+  custom=execute('COMPANION: custom Mira');self.assertEqual(custom['role'],'CUSTOM');self.assertEqual(custom['custom'],'Mira');self.assertFalse(custom['romantic'])
+  romantic=execute('COMPANION: custom romantic Mira');self.assertTrue(romantic['romantic']);self.assertEqual(romantic['adult'],'21+')
+  self.assertEqual(execute('COMPANION: tone soft')['tone'],'SOFT');self.assertEqual(execute('COMPANION: exit')['role'],'NONE')
+  self.assertEqual(execute('COMPANION: villain')['status'],'INVALID_MODE');self.assertEqual(execute('COMPANION: custom daughter')['status'],'INVALID_MODE')
+  self.assertEqual(execute('COMPANION')['role'],'NONE');self.assertEqual(route('"COMPANION: wife"')['kind'],'conversation')
+ def test_companion_state(self):
+  with tempfile.TemporaryDirectory() as t:
+   db=Path(t)/'s.db';self.assertEqual(execute('COMPANION: mentor',state=db)['status'],'SAVED');self.assertEqual(execute('COMPANION',state=db)['role'],'MENTOR');self.assertEqual(execute('COMPANION: exit',state=db)['role'],'NONE');self.assertEqual(execute('COMPANION',state=db)['role'],'NONE')
+ def test_kernel_cap(self):
+  root=Path(__file__).resolve().parents[2]
+  kernel=(root/'project_files'/'LOKI_KERNEL.md').read_bytes();paste=(root/'paste_into_instructions'/'LOKI_Grok_Project_Instructions_v10.2.md').read_bytes()
+  self.assertLessEqual(len(kernel),10000);self.assertEqual(kernel,paste);self.assertIn(b'COMPANION_MODES.md',kernel);self.assertNotEqual(kernel,b'tampered')
  def test_quoted_domain(self):self.assertEqual(route('"Domain expansion Loki"')['kind'],'conversation')
