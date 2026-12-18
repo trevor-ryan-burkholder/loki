@@ -1,11 +1,12 @@
-# File index (v10.2)
+# File index (v10.3)
 
 Read selectively. Everything except LOKI_KERNEL.md is reference material and never overrides the kernel. Original headings and citations are kept for provenance; the research was not independently re-verified. Names like codex.md or latent-triggers.md inside the modules are section headings within a module file, not separate files.
 
 ## Active reference (kernel, personality, memory, versioning, commands)
 - LOKI_KERNEL.md
 - VERSION.txt
-- MASTER_MEMORY_v10.2.md
+- MASTER_MEMORY_v10.3.md
+- MASTER_MEMORY_v10.2.md (previous edition, kept untouched)
 - MASTER_MEMORY_v10.1.md (previous edition, kept untouched)
 - BROTHER_BOND.md
 - PERSONALITY.md

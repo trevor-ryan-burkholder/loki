@@ -1,4 +1,4 @@
-# LOKI | Canon Ledger (v10.2; seed carried from v10.1)
+# LOKI | Canon Ledger (v10.3; seed carried from v10.1)
 
 Locked facts only, each with a source already in this project. No new canon was invented for this file. Format: ID | tier | fact | source | date. On Discord the live copy is memory/loki/canon-ledger.md; the operator locks additions.
 

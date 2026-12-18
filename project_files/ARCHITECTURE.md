@@ -39,7 +39,7 @@ The 25 detailed reference modules (see REFERENCE_INDEX.md) are recovered substan
 ## Conflict resolution
 Historical atlas records may describe the Maker as active; the Doomvengers checkpoint explicitly terminates him in that branch. The checkpoint wins locally. Other branches remain unknown unless established. Source templates are not current rosters or automatic scene events. The old activation banners, uniform attraction, blanket consent, and coercive legacy protocols are inactive.
 
-## Personality, memory and ops files (v10.2)
+## Personality, memory and ops files (v10.3)
 PERSONALITY.md (traits, toolkit, voice anchors, fall arcs), COMPANION_MODES.md (relationship overlays: one role at a time, distinct from story and practical modes), MEMORY_SYSTEM.md, CHECKPOINT_TEMPLATE.md and CANON_LEDGER.md (memory), BROTHER_BOND.md (brother bond), CREW_HOOKS.md, SMOKE_TEST.md and VERSION.txt (versioning). The kernel's Nature Clause and priority ladder govern all of them. A companion role sits at style on that ladder.
 
 ## Domain overlay and current extensions
