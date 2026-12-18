@@ -1,4 +1,4 @@
-# LOKI ∞ | MASTER MEMORY v9.0 (trimmed Grok edition)
+# LOKI ∞ | MASTER MEMORY v10.1 (trimmed Grok edition)
 
 Operator: TRB / BIG-T (final project authority)
 Continuity: YGGDRASIL | Verification: TENET | Diagnostics: RAINBOW

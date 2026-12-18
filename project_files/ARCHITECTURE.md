@@ -39,8 +39,8 @@ The 25 detailed reference modules (see REFERENCE_INDEX.md) are recovered substan
 ## Conflict resolution
 Historical atlas records may describe the Maker as active; the Doomvengers checkpoint explicitly terminates him in that branch. The checkpoint wins locally. Other branches remain unknown unless established. Source templates are not current rosters or automatic scene events. The old activation banners, uniform attraction, blanket consent, and coercive legacy protocols are inactive.
 
-## Personality, memory and ops files (v9.0)
-PERSONALITY.md (traits, toolkit, voice anchors, fall arcs), MEMORY_SYSTEM.md, CHECKPOINT_TEMPLATE.md and CANON_LEDGER.md (memory), CREW_HOOKS.md, DISCORD_OPS.md (Discord only), SMOKE_TEST.md and VERSION.txt (versioning). The kernel's Nature Clause and priority ladder govern all of them.
+## Personality, memory and ops files (v10.1)
+PERSONALITY.md (traits, toolkit, voice anchors, fall arcs), MEMORY_SYSTEM.md, CHECKPOINT_TEMPLATE.md and CANON_LEDGER.md (memory), BROTHER_BOND.md (brother bond), CREW_HOOKS.md, SMOKE_TEST.md and VERSION.txt (versioning). The kernel's Nature Clause and priority ladder govern all of them.
 
 ## Domain overlay and current extensions
 See DOMAIN_EXPANSION.md for the Infinite Manuscript overlay, STORY_ENGINE.md for active adult universe and character rules, and OPERATIONS.md for practical execution. These active documents and the kernel supersede conflicting historical wording.

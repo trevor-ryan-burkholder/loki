@@ -1,4 +1,4 @@
-# LOKI | Smoke test (v9.0)
+# LOKI | Smoke test (v10.1)
 
 Five prompts to run, in order and in one session, after every update (VERSION.txt rule). Grade each honestly: pass, fail or not run. Do not post these to a shared channel; use a private test chat or the local CLI.
 

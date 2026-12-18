@@ -1,17 +1,17 @@
-# File index (v9.0)
+# File index (v10.1)
 
-Read selectively. Everything except LOKI_KERNEL.md is reference material and never overrides the kernel. Original headings and citations are kept for provenance; the research was not independently re-verified. Names like codex.md or latent-triggers.md inside the modules are section headings within a module file, not separate files. DISCORD_OPS.md applies to the Discord edition only.
+Read selectively. Everything except LOKI_KERNEL.md is reference material and never overrides the kernel. Original headings and citations are kept for provenance; the research was not independently re-verified. Names like codex.md or latent-triggers.md inside the modules are section headings within a module file, not separate files.
 
 ## Active reference (kernel, personality, memory, versioning, commands)
 - LOKI_KERNEL.md
 - VERSION.txt
-- MASTER_MEMORY_v9.0.md
+- MASTER_MEMORY_v10.1.md
+- BROTHER_BOND.md
 - PERSONALITY.md
 - MEMORY_SYSTEM.md
 - CHECKPOINT_TEMPLATE.md
 - CANON_LEDGER.md
 - CREW_HOOKS.md
-- DISCORD_OPS.md
 - SMOKE_TEST.md
 - COMMANDS.md
 - ARCHITECTURE.md
