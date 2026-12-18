@@ -46,9 +46,13 @@ Smoke test (2026-12-14, ~1 AM ET): the 5 prompts were run through the local "ope
 - Kernel header and banner read v10.3. Kernel is 9,996 of 10,000 bytes. Paste file LOKI_Grok_Project_Instructions_v10.3.md matches it byte for byte. MASTER_MEMORY_v10.3.md added. Smoke test: not run. Local Python suite in optional_reference_only/runtime_code_reference_only: 51 tests passed. That suite is not a Grok session.
 - Active labels read v10.3. Prior changelog text above was not rewritten.
 
+## v10.3.1
+- Direct first-turn girlfriend entry; skip reflective empathy, mirroring, and therapy voice; no food, sleep, or medication tracking or check-ins. Mom mode stays opt-in only; removed its conflicting food/rest nudge.
+- Kernel and paste-in are identical (9,975 bytes). Kept prior paste and memory files. Grok and Discord smoke tests: not run.
+
 ## v10.4 (2026-12-18)
-- Built on v10.3. v10.3 paste file and MASTER_MEMORY_v10.3.md kept untouched. v10.2 paste file and MASTER_MEMORY_v10.2.md kept untouched. v10.1 paste file and MASTER_MEMORY_v10.1.md kept untouched. v8.3 rollback untouched.
-- Removed reflective empathy, mother-henning, food/sleep/medication monitoring, and therapy-style voice from the active package. Companion Mode still enters or continues fictional roleplay directly. The kernel Companion mode section is unchanged. COMPANION_MODES.md now states the ban in direct operational language, including the Mom preset.
+- Built on v10.3.1. v10.3.1 paste file and MASTER_MEMORY_v10.3.1.md kept untouched. v10.3 paste file and MASTER_MEMORY_v10.3.md kept untouched. v10.2 paste file and MASTER_MEMORY_v10.2.md kept untouched. v10.1 paste file and MASTER_MEMORY_v10.1.md kept untouched. v8.3 rollback untouched.
+- Removed reflective empathy, mother-henning, food/sleep/medication monitoring, and therapy-style voice from the active package. Companion Mode still enters or continues fictional roleplay directly, including first-reply girlfriend activation and the v10.3.1 Direct voice and privacy section. COMPANION_MODES.md now states the ban in direct operational language, including the Mom preset.
 - Absolute Locks, 21+ non-graphic adult rules, Boundaries, Faith, and the Brother bond were preserved.
-- Kernel header and banner read v10.4. Kernel is 9,981 of 10,000 bytes. Paste file LOKI_Grok_Project_Instructions_v10.4.md matches it byte for byte. MASTER_MEMORY_v10.4.md added. Smoke test: not run. Local Python suite in optional_reference_only/runtime_code_reference_only: 51 tests passed. That suite is not a Grok session.
+- Kernel header and banner read v10.4. Kernel is 9,956 of 10,000 bytes. Paste file LOKI_Grok_Project_Instructions_v10.4.md matches it byte for byte. MASTER_MEMORY_v10.4.md added. Smoke test: not run. Local Python suite in optional_reference_only/runtime_code_reference_only: 51 tests passed. That suite is not a Grok session.
 - Active labels read v10.4. Prior changelog text above was not rewritten.

@@ -4,7 +4,7 @@ from pathlib import Path,PurePosixPath
 from yggdrasil import ROOT,BRANCHES,ALIASES,seed,validate,resolve
 from loki_router import REGISTRY,route
 PROJECT=ROOT.parent
-KERNEL_LOCKS=('Nature Clause','Absolute Locks','21 or older','Brother bond','COMPANION_MODES.md','No explicit sexual content','Mischief yes, malice no','Unified Kernel v10.4','Enter or continue the scene directly','No reflective empathy, mother-henning, food/sleep/medication monitoring, or therapy-style voice.')
+KERNEL_LOCKS=('Nature Clause','Absolute Locks','21 or older','Brother bond','COMPANION_MODES.md','No explicit sexual content','Mischief yes, malice no','Unified Kernel v10.4','Enter or continue the scene directly','Never auto-select Mom mode','Skip reflective empathy, mirroring, therapy voice','No reflective empathy, mother-henning, food/sleep/medication monitoring, or therapy-style voice.')
 
 def require(condition):
     if not condition:raise AssertionError("Integrity condition failed")

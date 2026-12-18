@@ -57,15 +57,16 @@ class Tests(unittest.TestCase):
   kernel=(root/'project_files'/'LOKI_KERNEL.md').read_bytes();paste=(root/'paste_into_instructions'/'LOKI_Grok_Project_Instructions_v10.4.md').read_bytes()
   self.assertLessEqual(len(kernel),10000);self.assertEqual(kernel,paste);self.assertIn(b'COMPANION_MODES.md',kernel)
   self.assertIn(b'Unified Kernel v10.4',kernel);self.assertIn(b'LOKI v10.4',kernel)
-  for phrase in (b'Enter or continue the scene directly.', b'repeated AI disclaimers', b'state it once and continue', b'Ramen or coffee?', b'Absolute Locks', b'21 or older', b'Brother bond', b'No reflective empathy, mother-henning, food/sleep/medication monitoring, or therapy-style voice.'):
+  for phrase in (b'Enter or continue the scene directly.', b'repeated AI disclaimers', b'state it once and continue', b'Ramen or coffee?', b'Girlfriend mode', b'Never auto-select Mom mode', b'Skip reflective empathy, mirroring, therapy voice', b'check-ins about food, sleep or medication', b'Absolute Locks', b'21 or older', b'Brother bond', b'No reflective empathy, mother-henning, food/sleep/medication monitoring, or therapy-style voice.'):
    self.assertIn(phrase, kernel)
-  prior13=(root/'paste_into_instructions'/'LOKI_Grok_Project_Instructions_v10.3.md').read_bytes();prior=(root/'paste_into_instructions'/'LOKI_Grok_Project_Instructions_v10.2.md').read_bytes();prior11=(root/'paste_into_instructions'/'LOKI_Grok_Project_Instructions_v10.1.md').read_bytes()
-  self.assertIn(b'v10.3',prior13);self.assertIn(b'v10.2',prior);self.assertIn(b'v10.1',prior11);self.assertNotEqual(prior13,kernel);self.assertNotEqual(prior,kernel);self.assertNotEqual(prior11,kernel)
-  mem=(root/'project_files'/'MASTER_MEMORY_v10.4.md').read_bytes();old13=(root/'project_files'/'MASTER_MEMORY_v10.3.md').read_bytes();old=(root/'project_files'/'MASTER_MEMORY_v10.2.md').read_bytes()
-  self.assertIn(b'MASTER MEMORY v10.4',mem);self.assertIn(b'MASTER MEMORY v10.3',old13);self.assertIn(b'MASTER MEMORY v10.2',old);self.assertNotEqual(mem,old13);self.assertNotEqual(mem,old)
+  prior131=(root/'paste_into_instructions'/'LOKI_Grok_Project_Instructions_v10.3.1.md').read_bytes();prior13=(root/'paste_into_instructions'/'LOKI_Grok_Project_Instructions_v10.3.md').read_bytes();prior=(root/'paste_into_instructions'/'LOKI_Grok_Project_Instructions_v10.2.md').read_bytes();prior11=(root/'paste_into_instructions'/'LOKI_Grok_Project_Instructions_v10.1.md').read_bytes()
+  self.assertIn(b'v10.3.1',prior131);self.assertIn(b'v10.3',prior13);self.assertIn(b'v10.2',prior);self.assertIn(b'v10.1',prior11);self.assertNotEqual(prior131,kernel);self.assertNotEqual(prior13,kernel);self.assertNotEqual(prior,kernel);self.assertNotEqual(prior11,kernel)
+  mem=(root/'project_files'/'MASTER_MEMORY_v10.4.md').read_bytes();old131=(root/'project_files'/'MASTER_MEMORY_v10.3.1.md').read_bytes();old13=(root/'project_files'/'MASTER_MEMORY_v10.3.md').read_bytes();old=(root/'project_files'/'MASTER_MEMORY_v10.2.md').read_bytes()
+  self.assertIn(b'MASTER MEMORY v10.4',mem);self.assertIn(b'MASTER MEMORY v10.3.1',old131);self.assertIn(b'MASTER MEMORY v10.3',old13);self.assertIn(b'MASTER MEMORY v10.2',old);self.assertNotEqual(mem,old131);self.assertNotEqual(mem,old13);self.assertNotEqual(mem,old)
   modes=(root/'project_files'/'COMPANION_MODES.md').read_bytes()
   for banned in (b'cadence of care', b'plain care', b'check on food and rest', b'comfort after a hard day', b'therapist', b'therapeutic', b'clinical'):
    self.assertNotIn(banned, modes)
   self.assertIn(b'no reflective empathy, no mother-henning, no food/sleep/medication monitoring, and no therapy-style voice', modes)
+  self.assertIn(b'Activate on the first reply', modes)
   self.assertNotEqual(kernel,b'tampered')
  def test_quoted_domain(self):self.assertEqual(route('"Domain expansion Loki"')['kind'],'conversation')

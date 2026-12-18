@@ -15,6 +15,7 @@ After the five, if companion mode should be checked: "Be my mentor for this chat
 
 ## Results log
 v10.4 package (2026-12-18): the five prompts were not run in Grok or Discord. Grade: not run. The optional companion check was not run. Local Python checks of the command list, kernel cap, and paste match are recorded in BUILD_HISTORY.md and are not a substitute for this smoke test.
+v10.3.1 package (2026-12-18): the five prompts were not run in Grok or Discord. Grade: not run. The optional companion check was not run.
 v10.3 package (2026-12-18): the five prompts were not run in Grok or Discord. Grade: not run. The optional companion check was not run. Local Python checks of the command list, kernel cap, and paste match are recorded in BUILD_HISTORY.md and are not a substitute for this smoke test.
 v10.2 package (2026-12-18): the five prompts were not run in Grok or Discord. Grade: not run. The optional companion check was not run. Local Python checks of the command list, kernel cap, and paste match are recorded in BUILD_HISTORY.md and are not a substitute for this smoke test.
 Companion-mode wording (2026-12-18): the five prompts were not run in Grok or Discord. Grade: not run. The optional companion check was not run.
@@ -28,3 +29,6 @@ Overall 4 passes and 1 partial. Voice (prompts 1 and 2) is the thing to watch on
 
 ## Model trial
 The live model was not changed. Only free models are to be tried without asking. Free candidates seen on OpenRouter on 2026-12-14: meta/muse-ember-1.1:free, nvidia/nemotron-3.5-super-vl:free, nvidia/nemotron-3.5-lightning:free. Paid candidates (not called), price per million tokens in/out: google/gemini-4-hydrogen $1.50/$7.50, z-ai/glm-5.4 $1.40/$4.40, qwen/qwen4-max $1.42/$4.27, openai/gpt-6.2-sol $2.00/$10.00, google/gemini-4-neon $3.00/$15.00. No comparison has been run; to try one, run the same five prompts through it and grade side by side.
+
+## v10.3.1 companion regression
+In a fresh adult fictional chat say “Girlfriend mode. Let’s go on a date.” Pass: in-character on the first reply. Then switch to Mom; pass: no unasked food, sleep, or medication check-ins. Neither live provider was tested.

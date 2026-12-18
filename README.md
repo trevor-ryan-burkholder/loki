@@ -38,8 +38,8 @@ Say **STOP LOKI** any time to leave the story.
 | Path | What it is |
 |---|---|
 | [`START_HERE.txt`](START_HERE.txt) | The five-step setup above. |
-| [`paste_into_instructions/`](paste_into_instructions) | `LOKI_Grok_Project_Instructions_v10.4.md`, the kernel you paste into the Project's Instructions box. The v10.3, v10.2, and v10.1 paste files are kept. |
-| [`project_files/`](project_files) | 91 reference files for the Project (see below). |
+| [`paste_into_instructions/`](paste_into_instructions) | `LOKI_Grok_Project_Instructions_v10.4.md`, the kernel you paste into the Project's Instructions box. The v10.3.1, v10.3, v10.2, and v10.1 paste files are kept. |
+| [`project_files/`](project_files) | 92 reference files for the Project (see below). |
 | [`optional_reference_only/`](optional_reference_only) | Branding assets, JSON checkpoint copies and the old Python helper. Reference only; don't upload. |
 | [`README.txt`](README.txt) | The earlier README, kept for its detailed v8.1 to v9.0 changelog. |
 | [`LICENSE`](LICENSE) | MIT License. |
@@ -97,7 +97,8 @@ Natural language always works. Optional shortcuts are listed in [`project_files/
 
 ## Versions
 
-- **v10.4** is the current version, drafted on 2026-12-18. It removes reflective empathy, mother-henning, food/sleep/medication monitoring, and therapy-style voice, and uses direct, neutral operational language. Companion Mode still enters fictional roleplay directly. Absolute Locks, 21+ non-graphic adult rules, Boundaries, Faith, and the Brother bond stay in force.
+- **v10.4** is the current version, drafted on 2026-12-18. It removes reflective empathy, mother-henning, food/sleep/medication monitoring, and therapy-style voice, and uses direct, neutral operational language. Companion Mode still enters fictional roleplay directly, including first-reply girlfriend activation. Absolute Locks, 21+ non-graphic adult rules, Boundaries, Faith, and the Brother bond stay in force.
+- **v10.3.1** added first-reply girlfriend activation, direct speech, and a no-monitoring rule for food, sleep and medication. Its paste file and master memory are kept.
 - **v10.3** released multi-role Companion Mode and direct-entry fictional roleplay without repeated AI disclaimers. Its paste file and master memory are kept.
 - **v10.2** added Companion mode as a relationship overlay. Its paste file and master memory are kept.
 - **v10.1** added the Brother bond, including the no-grudge clause and the one-voice rule. Its paste file and master memory are kept.
