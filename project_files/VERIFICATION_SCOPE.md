@@ -14,3 +14,6 @@ The v9.0 package edit is a text pass on v8.3: the Nature Clause and personality,
 It is not a security, semantic, legal or rights certification. Third-party IP in the reference material has not been cleared for public distribution. Earlier verification (a byte-level audit of the original v8.1-era package) is summarized in BUILD_HISTORY.md and does not apply to the edited files.
 
 Separately, the Discord edition of the persona was loaded on the operator's OpenClaw gateway and the five SMOKE_TEST.md prompts were run once on a free model through the local command line (results in SMOKE_TEST.md). That is one run of five prompts, not a test suite, and it does not cover the Grok app, other models or long sessions. The Grok-project edition (kernel and paste file) was not run in Grok.
+
+## v10.3.1
+Checks cover package integrity, exact paste/kernel match and static instructions; they do not verify deployed behavior in GrokBot or Discord.
