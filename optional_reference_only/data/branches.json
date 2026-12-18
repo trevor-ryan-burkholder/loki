@@ -1,40 +1,47 @@
 {
   "JJK-THE-PAGE-TURNS": {
-    "source": "JJK_THE_PAGE_TURNS.md",
-    "seed": "JJK-THE-PAGE-TURNS.json",
+    "source": "../project_files/JJK_THE_PAGE_TURNS.md",
+    "seed": "data/JJK-THE-PAGE-TURNS.json",
     "aliases": [
       "JJK",
-      "JJK — The Page Turns",
+      "JJK \u2014 The Page Turns",
       "JJK: The Page Turns",
       "The Page Turns"
     ]
   },
   "JJK-MAKI-TRAINING": {
-    "source": "JJK_MAKI_TRAINING.md",
-    "seed": "JJK-MAKI-TRAINING.json",
+    "source": "../project_files/JJK_MAKI_TRAINING.md",
+    "seed": "data/JJK-MAKI-TRAINING.json",
     "aliases": [
       "Maki Training",
       "JJK: Maki Training"
     ]
   },
   "MIRROR-EARTH": {
-    "source": "MIRROR_EARTH.md",
-    "seed": "MIRROR-EARTH.json",
+    "source": "../project_files/MIRROR_EARTH.md",
+    "seed": "data/MIRROR-EARTH.json",
     "aliases": [
       "Mirror Earth"
     ]
   },
   "DOOMVENGERS": {
-    "source": "DOOMVENGERS.md",
-    "seed": "DOOMVENGERS.json",
+    "source": "../project_files/DOOMVENGERS.md",
+    "seed": "data/DOOMVENGERS.json",
     "aliases": []
   },
   "OGAS-CANTINA": {
-    "source": "OGAS_CANTINA.md",
-    "seed": "OGAS-CANTINA.json",
+    "source": "../project_files/OGAS_CANTINA.md",
+    "seed": "data/OGAS-CANTINA.json",
     "aliases": [
-      "Oga’s Cantina",
+      "Oga\u2019s Cantina",
       "Oga's Cantina"
+    ]
+  },
+  "VESPER-ROOFTOP": {
+    "source": "../project_files/VESPER_ROOFTOP.md",
+    "seed": "data/VESPER-ROOFTOP.json",
+    "aliases": [
+      "Vesper Rooftop"
     ]
   }
 }

@@ -1,5 +1,5 @@
 {
-  "edition": "v9.0",
+  "edition": "v10.2",
   "module_count": 25,
   "checkpoints": 6,
   "note": "The v8_1_source_scan figures describe the older input scan, not this package.",
@@ -16,5 +16,5 @@
     "padding_logical_bytes": 74460000,
     "archive_errors": 1
   },
-  "project_files": 87
+  "project_files": 89
 }

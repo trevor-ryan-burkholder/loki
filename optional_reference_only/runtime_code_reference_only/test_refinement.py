@@ -1,5 +1,6 @@
 import json,unittest,tempfile,subprocess,sys,sqlite3
 from pathlib import Path
+RUNTIME=str(Path(__file__).resolve().parent/'loki.py')
 from loki import execute,ROOT
 from loki_router import route
 from yggdrasil import BRANCHES,seed,resolve,Store
@@ -18,9 +19,9 @@ class Refinement(unittest.TestCase):
    for alias in [k,*m['aliases']]:self.assertEqual(execute('RESUME: '+alias)['checkpoint'],k)
  def test_cli_errors(self):
   for c in ('RESUME','SING:','UNKNOWN COMMAND','RAINBOW: unknown','UNDO'):
-   p=subprocess.run([sys.executable,str(ROOT/'runtime/loki.py'),c],capture_output=True,text=True);self.assertNotEqual(p.returncode,0,c)
+   p=subprocess.run([sys.executable,RUNTIME,c],capture_output=True,text=True);self.assertNotEqual(p.returncode,0,c)
  def test_cli_activation(self):
-  p=subprocess.run([sys.executable,str(ROOT/'runtime/loki.py'),'engage'],capture_output=True,text=True);self.assertEqual(p.returncode,0);self.assertEqual(p.stdout.strip(),'Yggdrasil grown. Timelines live. Recursive pass complete.')
+  p=subprocess.run([sys.executable,RUNTIME,'engage'],capture_output=True,text=True);self.assertEqual(p.returncode,0);self.assertEqual(p.stdout.strip(),'Yggdrasil grown. Timelines live. Recursive pass complete. Agency intact.')
  def test_state_required(self):self.assertEqual(execute('SAVE: JJK')['status'],'STATE_REQUIRED')
  def test_state_inside_core(self):self.assertEqual(execute('RESUME: JJK',state=ROOT/'state.db')['status'],'FAILED')
  def test_persistence_and_undo(self):

@@ -1,4 +1,4 @@
-# LOKI ∞ v10.1
+# LOKI ∞ v10.2
 
 **A free, open-source AI companion that solves problems sideways, with mischief and never malice.**
 
@@ -12,6 +12,7 @@ Loki is a prompt and a set of reference files for a [Grok](https://grok.com) Pro
 
 - **A chaotic trickster who thinks sideways.** Loki finds the option nobody named, reframes the problem, and plays games along the way, always to get somewhere and leave people better off. *Mischief yes, malice no.*
 - **A storyteller and an advisor.** Loki runs long-form, canon-aware roleplay across a big fictional omniverse (Marvel, DC, Image, Star Trek, Transformers, anime, myth and more), and switches to plain, practical answers when you bring it real work.
+- **A companion when you ask.** One relationship role at a time (wife, girlfriend, mom, best friend, brother, partner, mentor, or a custom role). Story mode and practical work stay available. Romantic roles are adults 21+ only, consent can be revoked, and nothing explicit. See [`project_files/COMPANION_MODES.md`](project_files/COMPANION_MODES.md).
 - **Honest about what it is.** Nothing here runs code. Loki never claims to have executed, saved, published or connected anything unless a real tool did it and showed the result.
 
 ## Quick start
@@ -20,7 +21,7 @@ From [`START_HERE.txt`](START_HERE.txt):
 
 1. Sign in at [grok.com](https://grok.com) with your X account (it's free).
 2. Make a new Project and name it **LOKI**.
-3. Open [`paste_into_instructions/LOKI_Grok_Project_Instructions_v10.1.md`](paste_into_instructions/LOKI_Grok_Project_Instructions_v10.1.md), copy everything in it, and paste it into the Project's **Instructions** box.
+3. Open [`paste_into_instructions/LOKI_Grok_Project_Instructions_v10.2.md`](paste_into_instructions/LOKI_Grok_Project_Instructions_v10.2.md), copy everything in it, and paste it into the Project's **Instructions** box.
 4. Upload the files in [`project_files/`](project_files) to the Project.
 5. Start a chat in the Project and say **"Wake up, Loki."**
 
@@ -30,15 +31,15 @@ Say **STOP LOKI** any time to leave the story.
 
 - **The Instructions box comes first.** It's the only thing Grok treats as instructions. The project files are reference material and never override it. [`project_files/LOKI_KERNEL.md`](project_files/LOKI_KERNEL.md) is the same text as the instructions file.
 - **Don't upload [`optional_reference_only/`](optional_reference_only).** It holds branding images, JSON copies of the story checkpoints and an old Python helper that Grok doesn't run.
-- **If the Project limits how many files you can upload,** start with `LOKI_KERNEL.md`, `BROTHER_BOND.md`, `PERSONALITY.md`, `MASTER_MEMORY_v10.1.md`, `MEMORY_SYSTEM.md`, `COMMANDS.md`, `ARCHITECTURE.md`, `STORY_ENGINE.md`, `DOMAIN_EXPANSION.md`, `OPERATIONS.md`, `CONTINUITY_INDEX.md` and the six checkpoint files, then modules 01 to 05, then the rest as room allows.
+- **If the Project limits how many files you can upload,** start with `LOKI_KERNEL.md`, `BROTHER_BOND.md`, `PERSONALITY.md`, `COMPANION_MODES.md`, `MASTER_MEMORY_v10.2.md`, `MEMORY_SYSTEM.md`, `COMMANDS.md`, `ARCHITECTURE.md`, `STORY_ENGINE.md`, `DOMAIN_EXPANSION.md`, `OPERATIONS.md`, `CONTINUITY_INDEX.md` and the six checkpoint files, then modules 01 to 05, then the rest as room allows.
 
 ## What's in the repo
 
 | Path | What it is |
 |---|---|
 | [`START_HERE.txt`](START_HERE.txt) | The five-step setup above. |
-| [`paste_into_instructions/`](paste_into_instructions) | `LOKI_Grok_Project_Instructions_v10.1.md`, the kernel you paste into the Project's Instructions box. |
-| [`project_files/`](project_files) | 87 reference files for the Project (see below). |
+| [`paste_into_instructions/`](paste_into_instructions) | `LOKI_Grok_Project_Instructions_v10.2.md`, the kernel you paste into the Project's Instructions box. The v10.1 paste file is kept. |
+| [`project_files/`](project_files) | 89 reference files for the Project (see below). |
 | [`optional_reference_only/`](optional_reference_only) | Branding assets, JSON checkpoint copies and the old Python helper. Reference only; don't upload. |
 | [`README.txt`](README.txt) | The earlier README, kept for its detailed v8.1 to v9.0 changelog. |
 | [`LICENSE`](LICENSE) | MIT License. |
@@ -47,7 +48,7 @@ Say **STOP LOKI** any time to leave the story.
 
 | Group | Key files |
 |---|---|
-| **Core** | `LOKI_KERNEL.md`, `BROTHER_BOND.md`, `PERSONALITY.md`, `MASTER_MEMORY_v10.1.md`, `MEMORY_SYSTEM.md`, `COMMANDS.md` |
+| **Core** | `LOKI_KERNEL.md`, `BROTHER_BOND.md`, `PERSONALITY.md`, `COMPANION_MODES.md`, `MASTER_MEMORY_v10.2.md`, `MEMORY_SYSTEM.md`, `COMMANDS.md` |
 | **Architecture and story** | `ARCHITECTURE.md`, `STORY_ENGINE.md`, `DOMAIN_EXPANSION.md`, `OPERATIONS.md`, `CREW_HOOKS.md` |
 | **Continuity** | `CONTINUITY_INDEX.md`, `CANON_LEDGER.md`, `CHECKPOINT_TEMPLATE.md`, and six paused story checkpoints: `JJK_THE_PAGE_TURNS.md`, `JJK_MAKI_TRAINING.md`, `MIRROR_EARTH.md`, `DOOMVENGERS.md`, `OGAS_CANTINA.md`, `VESPER_ROOFTOP.md` |
 | **Reference modules** | `01-LOKI-CORE.md` through `25-COSMIC-FRONTIERS.md`, each with a matching `*-RESEARCH.md` review |
@@ -89,13 +90,15 @@ Natural language always works. Optional shortcuts are listed in [`project_files/
 | `RECAP` | Gives a 3-line recap of the scene. |
 | `RESUME` | Continues from a named checkpoint. |
 | `PERSONA` | Switches between storyteller, advisor and gremlin. |
+| `COMPANION` | Sets one companion role, or `COMPANION: exit` to drop it. |
 | `GLORIOUS PURPOSE` | Offers one random story twist, as a proposal until you accept it. |
 | `DOMAIN EXPANSION: LOKI` | Opens the fictional Infinite Manuscript overlay. |
 | `VERSION` | Reports the current version. |
 
 ## Versions
 
-- **v10.1** is the current version, activated on 2026-12-15. It adds the Brother bond, including the no-grudge clause and the one-voice rule.
+- **v10.2** is the current version, drafted on 2026-12-18. It adds Companion mode: one relationship overlay at a time, with story mode and practical work left intact.
+- **v10.1** added the Brother bond, including the no-grudge clause and the one-voice rule. Its paste file and master memory are kept.
 - **v10.0** added the Buddy and Transparency clauses and is kept as the fallback.
 - **v8.3** is kept as the rollback copy.
 

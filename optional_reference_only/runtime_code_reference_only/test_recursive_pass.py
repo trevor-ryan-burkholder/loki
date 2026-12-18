@@ -1,5 +1,6 @@
 import unittest, subprocess, sys
-from loki import execute, ROOT
+from pathlib import Path
+from loki import execute
 from loki_router import route
 class RecursivePass(unittest.TestCase):
     def test_exact_operator_phrase(self):
@@ -12,7 +13,7 @@ class RecursivePass(unittest.TestCase):
     def test_missing_private_is_incomplete(self):
         self.assertEqual(execute('Loki on all files')['status'],'INCOMPLETE')
     def test_incomplete_exit_nonzero(self):
-        p=subprocess.run([sys.executable,str(ROOT/'runtime/loki.py'),'Loki on all files'],capture_output=True,text=True)
+        p=subprocess.run([sys.executable,str(Path(__file__).resolve().parent/'loki.py'),'Loki on all files'],capture_output=True,text=True)
         self.assertNotEqual(p.returncode,0)
     def test_bad_private_fails(self):
         self.assertEqual(execute('Loki on all files',private='/missing.zip')['status'],'FAILED')

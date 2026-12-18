@@ -2,8 +2,8 @@
 import json,re,sqlite3,unicodedata
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-BRANCHES=json.loads((ROOT/'continuity/branches.json').read_text())
-TEMPLATE=json.loads((ROOT/'continuity/CHECKPOINT_TEMPLATE.json').read_text())
+BRANCHES=json.loads((ROOT/'data'/'branches.json').read_text())
+TEMPLATE=json.loads((ROOT/'data'/'CHECKPOINT_TEMPLATE.json').read_text())
 def norm(s):
     s=unicodedata.normalize('NFKC',s).casefold().replace('’',"'").replace("'",'')
     return re.sub(r'[^\w]+','-',s).strip('-')

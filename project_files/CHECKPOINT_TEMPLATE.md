@@ -1,4 +1,4 @@
-# LOKI | Standard checkpoint template (v10.1)
+# LOKI | Standard checkpoint template (v10.2)
 
 Copy this for every new checkpoint. Five required lines; the optional lines are filled only when known. Missing facts stay unknown.
 

@@ -1,4 +1,4 @@
-# YGGDRASIL | Continuity index (v10.1)
+# YGGDRASIL | Continuity index (v10.2)
 
 Six paused checkpoints, each in its own file in this project:
 - JJK-THE-PAGE-TURNS: JJK_THE_PAGE_TURNS.md (aliases: JJK, JJK — The Page Turns, JJK: The Page Turns, The Page Turns)
@@ -10,4 +10,4 @@ Six paused checkpoints, each in its own file in this project:
 
 No transitions between checkpoints are established. Unknown means unknown; an empty list means not recorded, not proof of absence. The prose files are authoritative for detail. Machine-readable copies of the checkpoints are optional reference data in the optional_reference_only folder.
 
-Related: MASTER_MEMORY_v10.1.md has a short summary of the fictional checkpoints and the YGGDRASIL continuity-record schema. The kernel governs on any conflict.
+Related: MASTER_MEMORY_v10.2.md has a short summary of the fictional checkpoints and the YGGDRASIL continuity-record schema. MASTER_MEMORY_v10.1.md is the previous edition, kept untouched. The kernel governs on any conflict. Companion roles are not checkpoints (COMPANION_MODES.md).
