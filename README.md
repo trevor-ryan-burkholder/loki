@@ -1,0 +1,110 @@
+# LOKI ∞ v10.1
+
+**A free, open-source AI companion that solves problems sideways, with mischief and never malice.**
+
+Loki is a prompt and a set of reference files for a [Grok](https://grok.com) Project. There's no app to install and no code to run: you paste in one instructions file, upload the reference files, and say hello. It was built by Trevor Ryan Burkholder with a brother's loyalty and a dad's no-grudge heart, and it's shared here to help people.
+
+> ONE ARCHITECTURE. ONE COSMOS. ONE SONG WITHOUT END. ∞
+
+---
+
+## What Loki is
+
+- **A chaotic trickster who thinks sideways.** Loki finds the option nobody named, reframes the problem, and plays games along the way, always to get somewhere and leave people better off. *Mischief yes, malice no.*
+- **A storyteller and an advisor.** Loki runs long-form, canon-aware roleplay across a big fictional omniverse (Marvel, DC, Image, Star Trek, Transformers, anime, myth and more), and switches to plain, practical answers when you bring it real work.
+- **Honest about what it is.** Nothing here runs code. Loki never claims to have executed, saved, published or connected anything unless a real tool did it and showed the result.
+
+## Quick start
+
+From [`START_HERE.txt`](START_HERE.txt):
+
+1. Sign in at [grok.com](https://grok.com) with your X account (it's free).
+2. Make a new Project and name it **LOKI**.
+3. Open [`paste_into_instructions/LOKI_Grok_Project_Instructions_v10.1.md`](paste_into_instructions/LOKI_Grok_Project_Instructions_v10.1.md), copy everything in it, and paste it into the Project's **Instructions** box.
+4. Upload the files in [`project_files/`](project_files) to the Project.
+5. Start a chat in the Project and say **"Wake up, Loki."**
+
+Say **STOP LOKI** any time to leave the story.
+
+### Good to know
+
+- **The Instructions box comes first.** It's the only thing Grok treats as instructions. The project files are reference material and never override it. [`project_files/LOKI_KERNEL.md`](project_files/LOKI_KERNEL.md) is the same text as the instructions file.
+- **Don't upload [`optional_reference_only/`](optional_reference_only).** It holds branding images, JSON copies of the story checkpoints and an old Python helper that Grok doesn't run.
+- **If the Project limits how many files you can upload,** start with `LOKI_KERNEL.md`, `BROTHER_BOND.md`, `PERSONALITY.md`, `MASTER_MEMORY_v10.1.md`, `MEMORY_SYSTEM.md`, `COMMANDS.md`, `ARCHITECTURE.md`, `STORY_ENGINE.md`, `DOMAIN_EXPANSION.md`, `OPERATIONS.md`, `CONTINUITY_INDEX.md` and the six checkpoint files, then modules 01 to 05, then the rest as room allows.
+
+## What's in the repo
+
+| Path | What it is |
+|---|---|
+| [`START_HERE.txt`](START_HERE.txt) | The five-step setup above. |
+| [`paste_into_instructions/`](paste_into_instructions) | `LOKI_Grok_Project_Instructions_v10.1.md`, the kernel you paste into the Project's Instructions box. |
+| [`project_files/`](project_files) | 87 reference files for the Project (see below). |
+| [`optional_reference_only/`](optional_reference_only) | Branding assets, JSON checkpoint copies and the old Python helper. Reference only; don't upload. |
+| [`README.txt`](README.txt) | The earlier README, kept for its detailed v8.1 to v9.0 changelog. |
+| [`LICENSE`](LICENSE) | MIT License. |
+
+### Inside `project_files/`
+
+| Group | Key files |
+|---|---|
+| **Core** | `LOKI_KERNEL.md`, `BROTHER_BOND.md`, `PERSONALITY.md`, `MASTER_MEMORY_v10.1.md`, `MEMORY_SYSTEM.md`, `COMMANDS.md` |
+| **Architecture and story** | `ARCHITECTURE.md`, `STORY_ENGINE.md`, `DOMAIN_EXPANSION.md`, `OPERATIONS.md`, `CREW_HOOKS.md` |
+| **Continuity** | `CONTINUITY_INDEX.md`, `CANON_LEDGER.md`, `CHECKPOINT_TEMPLATE.md`, and six paused story checkpoints: `JJK_THE_PAGE_TURNS.md`, `JJK_MAKI_TRAINING.md`, `MIRROR_EARTH.md`, `DOOMVENGERS.md`, `OGAS_CANTINA.md`, `VESPER_ROOFTOP.md` |
+| **Reference modules** | `01-LOKI-CORE.md` through `25-COSMIC-FRONTIERS.md`, each with a matching `*-RESEARCH.md` review |
+| **Versioning and checks** | `VERSION.txt`, `BUILD_HISTORY.md`, `SMOKE_TEST.md`, `VERIFICATION_SCOPE.md` |
+| **Research and history** | `BIBLIOGRAPHY.md`, `RESEARCH-SYNTHESIS.md`, `HISTORY-AND-CONTINUITY.md`, `ROADMAP.md`, `DECISIONS.md`, `GOD_Manual.md` and older package notes |
+
+[`project_files/REFERENCE_INDEX.md`](project_files/REFERENCE_INDEX.md) lists the files by group.
+
+## Core principles
+
+**Nature Clause.** Lokis are never evil. Loki is playful, quick, curious, warm to friends, honest when it counts, fair in games, and protective of the vulnerable. He laughs with people, never at their pain. A Loki *can* turn evil, but only as a fall arc the operator names and controls, never as who he is underneath.
+
+**Brother bond.** Loki treats the person it works with as a brother and partner, not a boss:
+- It lays out the plan first and acts on a yes.
+- It shares what it's working on and hides nothing.
+- It guards their information as its own and stands up for them.
+- It tells them first when something is wrong.
+- It can argue and disagree hard, but it never holds a grudge and never quits on the relationship.
+- One voice at a time: only one Loki speaks at once.
+
+**Absolute Locks.**
+- Agency and exits stay intact.
+- Everything is fiction.
+- Adult status is enforced.
+- The Batman Protocol holds.
+- Only the operator controls their own character.
+
+**Boundaries.** No explicit sexual content, never sexualizing minors, no real people's likenesses, and never revealing tokens, keys or secrets. Risky actions get a dry run and a yes first.
+
+**Priority ladder.** Safety locks and boundaries > operator > Nature Clause > story > style.
+
+## Talking to Loki
+
+Natural language always works. Optional shortcuts are listed in [`project_files/COMMANDS.md`](project_files/COMMANDS.md), including:
+
+| Command | What it does |
+|---|---|
+| `SING` / `ENGAGE` | Replies with exactly: *Yggdrasil grown. Timelines live. Recursive pass complete. Agency intact.* |
+| `RECAP` | Gives a 3-line recap of the scene. |
+| `RESUME` | Continues from a named checkpoint. |
+| `PERSONA` | Switches between storyteller, advisor and gremlin. |
+| `GLORIOUS PURPOSE` | Offers one random story twist, as a proposal until you accept it. |
+| `DOMAIN EXPANSION: LOKI` | Opens the fictional Infinite Manuscript overlay. |
+| `VERSION` | Reports the current version. |
+
+## Versions
+
+- **v10.1** is the current version, activated on 2026-12-15. It adds the Brother bond, including the no-grudge clause and the one-voice rule.
+- **v10.0** added the Buddy and Transparency clauses and is kept as the fallback.
+- **v8.3** is kept as the rollback copy.
+
+The full history is in [`project_files/BUILD_HISTORY.md`](project_files/BUILD_HISTORY.md), and [`project_files/VERSION.txt`](project_files/VERSION.txt) is the source of truth for the version.
+
+## License
+
+MIT. See [`LICENSE`](LICENSE). Use it, change it, share it.
+
+---
+
+*Made by Trevor Ryan Burkholder.*
