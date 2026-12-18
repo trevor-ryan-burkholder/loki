@@ -4,7 +4,7 @@ from pathlib import Path,PurePosixPath
 from yggdrasil import ROOT,BRANCHES,ALIASES,seed,validate,resolve
 from loki_router import REGISTRY,route
 PROJECT=ROOT.parent
-KERNEL_LOCKS=('Nature Clause','Absolute Locks','21 or older','Brother bond','COMPANION_MODES.md','No explicit sexual content','Mischief yes, malice no','Unified Kernel v10.3','Enter or continue the scene directly')
+KERNEL_LOCKS=('Nature Clause','Absolute Locks','21 or older','Brother bond','COMPANION_MODES.md','No explicit sexual content','Mischief yes, malice no','Unified Kernel v10.4','Enter or continue the scene directly','No reflective empathy, mother-henning, food/sleep/medication monitoring, or therapy-style voice.')
 
 def require(condition):
     if not condition:raise AssertionError("Integrity condition failed")
@@ -65,7 +65,7 @@ def private_check(path):
 def kernel_check():
     try:
         kernel=(PROJECT/'project_files'/'LOKI_KERNEL.md').read_bytes()
-        paste=(PROJECT/'paste_into_instructions'/'LOKI_Grok_Project_Instructions_v10.3.md').read_bytes()
+        paste=(PROJECT/'paste_into_instructions'/'LOKI_Grok_Project_Instructions_v10.4.md').read_bytes()
         text=kernel.decode()
         return len(kernel)<=10000 and kernel==paste and all(phrase in text for phrase in KERNEL_LOCKS) and (PROJECT/'project_files'/'COMPANION_MODES.md').is_file()
     except (OSError,UnicodeError):
