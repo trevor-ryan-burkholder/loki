@@ -55,5 +55,8 @@ class Tests(unittest.TestCase):
  def test_kernel_cap(self):
   root=Path(__file__).resolve().parents[2]
   kernel=(root/'project_files'/'LOKI_KERNEL.md').read_bytes();paste=(root/'paste_into_instructions'/'LOKI_Grok_Project_Instructions_v10.2.md').read_bytes()
-  self.assertLessEqual(len(kernel),10000);self.assertEqual(kernel,paste);self.assertIn(b'COMPANION_MODES.md',kernel);self.assertNotEqual(kernel,b'tampered')
+  self.assertLessEqual(len(kernel),10000);self.assertEqual(kernel,paste);self.assertIn(b'COMPANION_MODES.md',kernel)
+  for phrase in (b'Enter or continue the scene directly.', b'repeated AI disclaimers', b'state it once and continue', b'Ramen or coffee?'):
+   self.assertIn(phrase, kernel)
+  self.assertNotEqual(kernel,b'tampered')
  def test_quoted_domain(self):self.assertEqual(route('"Domain expansion Loki"')['kind'],'conversation')

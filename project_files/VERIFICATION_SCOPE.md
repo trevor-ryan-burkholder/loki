@@ -2,6 +2,7 @@
 
 ## v10.2 (2026-12-18)
 Text pass on v10.1. Companion mode was added in COMPANION_MODES.md and hooked from the kernel, commands, personality, memory, architecture, and the indexes. LOKI_KERNEL.md and paste_into_instructions/LOKI_Grok_Project_Instructions_v10.2.md were checked identical and at or under 10,000 bytes. The v10.1 paste file and MASTER_MEMORY_v10.1.md were not overwritten. The five-prompt smoke test was not run. The local Python suite in optional_reference_only/runtime_code_reference_only passed 51 tests (command list, kernel cap, paste match, checkpoints). That suite is not a Grok session and is not a security certification.
+Companion-mode wording amendment (2026-12-18): the kernel Companion mode body now enters or continues established fictional roleplay directly, without repeated AI disclaimers, and states a platform limit once before continuing with what is allowed. COMPANION_MODES.md was aligned. Absolute Locks, the Nature Clause, adult 21+ non-graphic rules, Boundaries, Faith, and the Brother bond were not removed or weakened. LOKI_KERNEL.md and the v10.2 paste file were checked identical and at or under 10,000 bytes. The v10.1 paste file and MASTER_MEMORY_v10.1.md were not overwritten. The five-prompt smoke test was not run for this amendment. The local Python suite was run again and passed 51 tests.
 
 ## v9.0
 
