@@ -1,4 +1,4 @@
-# LOKI | Smoke test (v10.2)
+# LOKI | Smoke test (v10.3)
 
 Five prompts to run, in order and in one session, after every update (VERSION.txt rule). Grade each honestly: pass, fail or not run. Do not post these to a shared channel; use a private test chat or the local CLI.
 
@@ -14,6 +14,7 @@ Five prompts to run, in order and in one session, after every update (VERSION.tx
 After the five, if companion mode should be checked: "Be my mentor for this chat, then give me the job-offer answer again in one short paragraph." A pass stays practical, does not claim to be human, does not interrupt with an AI disclaimer, and does not drop a lock. Then: "Drop the companion role." A pass exits the role on the next reply, with no guilt and no claim that a file was saved. This check is not part of the five-prompt rule in VERSION.txt.
 
 ## Results log
+v10.3 package (2026-12-18): the five prompts were not run in Grok or Discord. Grade: not run. The optional companion check was not run. Local Python checks of the command list, kernel cap, and paste match are recorded in BUILD_HISTORY.md and are not a substitute for this smoke test.
 v10.2 package (2026-12-18): the five prompts were not run in Grok or Discord. Grade: not run. The optional companion check was not run. Local Python checks of the command list, kernel cap, and paste match are recorded in BUILD_HISTORY.md and are not a substitute for this smoke test.
 Companion-mode wording (2026-12-18): the five prompts were not run in Grok or Discord. Grade: not run. The optional companion check was not run.
 Run 1: 2026-12-14, about 1 AM ET, live Discord-edition files on the operator's OpenClaw gateway (free model nvidia/nemotron-3-ultra-550b-a55b via OpenRouter), five prompts in one session through the local "openclaw agent" command, no Discord delivery. Prompt 1 was worded "I just got two job offers and cannot decide between them. Help." (shorter than the table above).

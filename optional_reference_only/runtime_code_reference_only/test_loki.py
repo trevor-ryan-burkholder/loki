@@ -25,10 +25,10 @@ class Tests(unittest.TestCase):
  def test_corporeal(self):self.assertEqual(execute('CORPOREAL')['mode'],'CORPOREAL')
  def test_exit(self):self.assertEqual(execute('EXIT')['status'],'ROUTED_ONLY')
  def test_integrity(self):
-  root=Path(__file__).resolve().parents[2];kernel=(root/'project_files'/'LOKI_KERNEL.md').read_bytes();paste=(root/'paste_into_instructions'/'LOKI_Grok_Project_Instructions_v10.2.md').read_bytes()
+  root=Path(__file__).resolve().parents[2];kernel=(root/'project_files'/'LOKI_KERNEL.md').read_bytes();paste=(root/'paste_into_instructions'/'LOKI_Grok_Project_Instructions_v10.3.md').read_bytes()
   self.assertTrue(len(kernel)<=10000 and kernel==paste);self.assertFalse(len(b'tampered')<=10000 and b'tampered'==paste)
  def test_extra_file(self):
-  root=Path(__file__).resolve().parents[2];kernel=(root/'project_files'/'LOKI_KERNEL.md').read_bytes();paste=(root/'paste_into_instructions'/'LOKI_Grok_Project_Instructions_v10.2.md').read_bytes();extra=kernel+b'x'*(10001-len(kernel));self.assertGreater(len(extra),10000);self.assertNotEqual(extra,paste)
+  root=Path(__file__).resolve().parents[2];kernel=(root/'project_files'/'LOKI_KERNEL.md').read_bytes();paste=(root/'paste_into_instructions'/'LOKI_Grok_Project_Instructions_v10.3.md').read_bytes();extra=kernel+b'x'*(10001-len(kernel));self.assertGreater(len(extra),10000);self.assertNotEqual(extra,paste)
 
  def test_domain_aliases(self):
   for c in ('DOMAIN EXPANSION','Domain expansion Loki','DOMAIN EXPANSION: LOKI'):
@@ -54,9 +54,14 @@ class Tests(unittest.TestCase):
    db=Path(t)/'s.db';self.assertEqual(execute('COMPANION: mentor',state=db)['status'],'SAVED');self.assertEqual(execute('COMPANION',state=db)['role'],'MENTOR');self.assertEqual(execute('COMPANION: exit',state=db)['role'],'NONE');self.assertEqual(execute('COMPANION',state=db)['role'],'NONE')
  def test_kernel_cap(self):
   root=Path(__file__).resolve().parents[2]
-  kernel=(root/'project_files'/'LOKI_KERNEL.md').read_bytes();paste=(root/'paste_into_instructions'/'LOKI_Grok_Project_Instructions_v10.2.md').read_bytes()
+  kernel=(root/'project_files'/'LOKI_KERNEL.md').read_bytes();paste=(root/'paste_into_instructions'/'LOKI_Grok_Project_Instructions_v10.3.md').read_bytes()
   self.assertLessEqual(len(kernel),10000);self.assertEqual(kernel,paste);self.assertIn(b'COMPANION_MODES.md',kernel)
-  for phrase in (b'Enter or continue the scene directly.', b'repeated AI disclaimers', b'state it once and continue', b'Ramen or coffee?'):
+  self.assertIn(b'Unified Kernel v10.3',kernel);self.assertIn(b'LOKI v10.3',kernel)
+  for phrase in (b'Enter or continue the scene directly.', b'repeated AI disclaimers', b'state it once and continue', b'Ramen or coffee?', b'Absolute Locks', b'21 or older', b'Brother bond'):
    self.assertIn(phrase, kernel)
+  prior=(root/'paste_into_instructions'/'LOKI_Grok_Project_Instructions_v10.2.md').read_bytes();prior11=(root/'paste_into_instructions'/'LOKI_Grok_Project_Instructions_v10.1.md').read_bytes()
+  self.assertIn(b'v10.2',prior);self.assertIn(b'v10.1',prior11);self.assertNotEqual(prior,kernel);self.assertNotEqual(prior11,kernel)
+  mem=(root/'project_files'/'MASTER_MEMORY_v10.3.md').read_bytes();old=(root/'project_files'/'MASTER_MEMORY_v10.2.md').read_bytes()
+  self.assertIn(b'MASTER MEMORY v10.3',mem);self.assertIn(b'MASTER MEMORY v10.2',old);self.assertNotEqual(mem,old)
   self.assertNotEqual(kernel,b'tampered')
  def test_quoted_domain(self):self.assertEqual(route('"Domain expansion Loki"')['kind'],'conversation')

@@ -1,4 +1,4 @@
 These files are optional and are NOT meant to be uploaded to the Grok project.
 - assets/: original geometric branding (diamond mark, wordmark, wallpapers, diagram) as SVG/PNG plus design tokens.
 - data/: machine-readable copies of the six checkpoints and the checkpoint template (CHECKPOINT_TEMPLATE.md in project_files/ is the standard template Grok uses) (the .md versions in project_files/ are the ones Grok should use).
-- runtime_code_reference_only/: the old local Python helper and its command list. Grok does not run this code. Kept only so nothing is lost; its text was scrubbed of the old system name and its SING line updated. v10.2 adds the COMPANION command and checks the kernel cap against project_files/LOKI_KERNEL.md.
+- runtime_code_reference_only/: the old local Python helper and its command list. Grok does not run this code. Kept only so nothing is lost; its text was scrubbed of the old system name and its SING line updated. v10.2 added the COMPANION command. v10.3 checks the kernel cap and a byte match against project_files/LOKI_KERNEL.md and paste_into_instructions/LOKI_Grok_Project_Instructions_v10.3.md.
