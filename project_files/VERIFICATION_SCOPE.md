@@ -1,5 +1,8 @@
 # Verification scope
 
+## v10.4 (2026-12-18)
+Text pass on v10.3. Reflective empathy, mother-henning, food/sleep/medication monitoring, and therapy-style voice were removed from the active package. Direct, neutral operational language is used instead. The kernel Companion mode section is unchanged: fictional roleplay still enters or continues the scene directly. Absolute Locks, 21+ non-graphic adult rules, Boundaries, Faith, and the Brother bond were not removed or weakened. LOKI_KERNEL.md and paste_into_instructions/LOKI_Grok_Project_Instructions_v10.4.md were checked identical and under 10,000 bytes (9,981). The v10.3, v10.2, and v10.1 paste files and MASTER_MEMORY_v10.3.md, MASTER_MEMORY_v10.2.md, and MASTER_MEMORY_v10.1.md were not overwritten. MASTER_MEMORY_v10.4.md was added. The five-prompt smoke test was not run. The local Python suite in optional_reference_only/runtime_code_reference_only passed 51 tests (command list, kernel cap, paste match, checkpoints). That suite is not a Grok session and is not a security certification.
+
 ## v10.3 (2026-12-18)
 Text pass on v10.2. The kernel header and wake-up banner now read v10.3. The Companion mode section is unchanged: multi-role companion overlay, and fictional roleplay enters or continues the scene directly without repeated AI disclaimers. Absolute Locks, 21+ non-graphic adult rules, Boundaries, Faith, and the Brother bond were not removed or weakened. LOKI_KERNEL.md and paste_into_instructions/LOKI_Grok_Project_Instructions_v10.3.md were checked identical and at or under 10,000 bytes (9,996). The v10.2 and v10.1 paste files and MASTER_MEMORY_v10.2.md and MASTER_MEMORY_v10.1.md were not overwritten. MASTER_MEMORY_v10.3.md was added. The five-prompt smoke test was not run. The local Python suite in optional_reference_only/runtime_code_reference_only passed 51 tests (command list, kernel cap, paste match, checkpoints). That suite is not a Grok session and is not a security certification.
 
@@ -15,5 +18,5 @@ It is not a security, semantic, legal or rights certification. Third-party IP in
 
 Separately, the Discord edition of the persona was loaded on the operator's OpenClaw gateway and the five SMOKE_TEST.md prompts were run once on a free model through the local command line (results in SMOKE_TEST.md). That is one run of five prompts, not a test suite, and it does not cover the Grok app, other models or long sessions. The Grok-project edition (kernel and paste file) was not run in Grok.
 
-## v10.3.1
-Checks cover package integrity, exact paste/kernel match and static instructions; they do not verify deployed behavior in GrokBot or Discord.
+## v10.4.1
+Local package checks verify prompt parity and routing rules. They do not verify live deployment or model behavior.

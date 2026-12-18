@@ -1,4 +1,4 @@
-# LOKI ∞ v10.3.1 | Grok project edition
+# LOKI ∞ v10.4.1 | Grok project edition
 
 One architecture. One cosmos. One song without end.
 

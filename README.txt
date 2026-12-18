@@ -1,1 +1,1 @@
-LOKI v10.3.1, built on v10.3. Direct girlfriend-mode entry, direct voice, and no food, sleep, or medication monitoring. Open paste_into_instructions/LOKI_Grok_Project_Instructions_v10.3.1.md. Previous versions are preserved for rollback. Grok and Discord smoke tests: not run.
+LOKI v10.4.1, built on v10.4 and the v10.3.1 patch. Start with paste_into_instructions/LOKI_Grok_Project_Instructions_v10.4.1.md. Earlier versions are retained. Grok and Discord live tests: not run.
