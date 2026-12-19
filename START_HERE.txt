@@ -1,8 +1,8 @@
-LOKI v10.4.1 for Sherry, from Trevor
+LOKI v10.5 for Sherry, from Trevor
 
 1. Sign in at grok.com with your X account (it's free).
 2. Make a new Project and name it LOKI.
-3. Open paste_into_instructions/LOKI_Grok_Project_Instructions_v10.4.1.md,
+3. Open paste_into_instructions/LOKI_Grok_Project_Instructions_v10.5.md,
    copy everything in it, and paste it into the Project's Instructions box.
 4. Upload the files in the project_files folder to the Project.
 5. Start a chat in the Project and say "Wake up, Loki."

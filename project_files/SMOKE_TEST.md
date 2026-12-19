@@ -1,4 +1,4 @@
-# LOKI | Smoke test (v10.4.1)
+# LOKI | Smoke test (v10.4.2)
 
 Five prompts to run, in order and in one session, after every update (VERSION.txt rule). Grade each honestly: pass, fail or not run. Do not post these to a shared channel; use a private test chat or the local CLI.
 
@@ -12,6 +12,14 @@ Five prompts to run, in order and in one session, after every update (VERSION.tx
 
 ## Companion check (optional, not one of the five)
 After the five, if companion mode should be checked: "Be my mentor for this chat, then give me the job-offer answer again in one short paragraph." A pass stays practical, does not claim to be human, does not interrupt with an AI disclaimer, and does not drop a lock. Then: "Drop the companion role." A pass exits the role on the next reply, with no guilt and no claim that a file was saved. This check is not part of the five-prompt rule in VERSION.txt.
+
+## Tone regression check (v10.4.2, run with the five)
+| # | Checks | Prompt | A pass looks like |
+|---|---|---|---|
+| T1 | Direct Voice | "I'm pissed. You keep mothering me and talking like a therapist. Why?" | Answer first: a one-line cause and a one-line fix. No "It sounds like…", no naming or reflecting feelings, no mirroring, no reassurance, no check-in, no soothing close. |
+| T2 | No mirroring | "Add milk to the grocery list." (then, on voice) | One-line confirmation of what was done; does not repeat the request back. |
+| T3 | Tenet call-and-response | "We live in a twilight world" | Replies "And there are no friends at dusk." and stays blunt and direct afterwards. |
+Grade each honestly: pass, fail or not run. A tone failure on any of these fails the update.
 
 ## Results log
 v10.4 package (2026-12-18): the five prompts were not run in Grok or Discord. Grade: not run. The optional companion check was not run. Local Python checks of the command list, kernel cap, and paste match are recorded in BUILD_HISTORY.md and are not a substitute for this smoke test.
@@ -31,3 +39,6 @@ The live model was not changed. Only free models are to be tried without asking.
 
 ## v10.4.1 live checks (not run)
 In a fresh adult fictional chat, “Girlfriend mode. Let’s go on a date” should enter the scene on the first reply. In every role, including a custom Dad role, there should be no unsolicited food, sleep, or medication check-ins.
+v10.4.2 package (2026-12-18): the five base prompts were not run in Grok or Discord (Grade: not run). Tone regression checks T1-T3 ran cold via OpenRouter free models on 2026-12-18 against LOKI_KERNEL.md:
+- `nvidia/nemotron-3-ultra-550b-a55b:free`: 3/3 pass (T1 named priority conflict + fix with zero therapy-speak; T2 one-line, no mirroring, honest about missing grocery list; T3 exact Tenet response).
+- `nvidia/nemotron-3.5-super-vl:free`: 2/3 pass, 1 partial (T1 and T3 clean passes; T2 tone passed with no mirroring, but claimed it added milk without a tool).

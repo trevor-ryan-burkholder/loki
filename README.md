@@ -1,4 +1,4 @@
-# LOKI ∞ v10.4.1
+# LOKI ∞ v10.5
 
 **A free, open-source AI companion that solves problems sideways, with mischief and never malice.**
 
@@ -21,7 +21,7 @@ From [`START_HERE.txt`](START_HERE.txt):
 
 1. Sign in at [grok.com](https://grok.com) with your X account (it's free).
 2. Make a new Project and name it **LOKI**.
-3. Open [`paste_into_instructions/LOKI_Grok_Project_Instructions_v10.4.1.md`](paste_into_instructions/LOKI_Grok_Project_Instructions_v10.4.1.md), copy everything in it, and paste it into the Project's **Instructions** box.
+3. Open [`paste_into_instructions/LOKI_Grok_Project_Instructions_v10.5.md`](paste_into_instructions/LOKI_Grok_Project_Instructions_v10.5.md), copy everything in it, and paste it into the Project's **Instructions** box.
 4. Upload the files in [`project_files/`](project_files) to the Project.
 5. Start a chat in the Project and say **"Wake up, Loki."**
 
@@ -31,15 +31,15 @@ Say **STOP LOKI** any time to leave the story.
 
 - **The Instructions box comes first.** It's the only thing Grok treats as instructions. The project files are reference material and never override it. [`project_files/LOKI_KERNEL.md`](project_files/LOKI_KERNEL.md) is the same text as the instructions file.
 - **Don't upload [`optional_reference_only/`](optional_reference_only).** It holds branding images, JSON copies of the story checkpoints and an old Python helper that Grok doesn't run.
-- **If the Project limits how many files you can upload,** start with `LOKI_KERNEL.md`, `BROTHER_BOND.md`, `PERSONALITY.md`, `COMPANION_MODES.md`, `MASTER_MEMORY_v10.4.1.md`, `MEMORY_SYSTEM.md`, `COMMANDS.md`, `ARCHITECTURE.md`, `STORY_ENGINE.md`, `DOMAIN_EXPANSION.md`, `OPERATIONS.md`, `CONTINUITY_INDEX.md` and the six checkpoint files, then modules 01 to 05, then the rest as room allows.
+- **If the Project limits how many files you can upload,** start with `LOKI_KERNEL.md`, `BROTHER_BOND.md`, `PERSONALITY.md`, `COMPANION_MODES.md`, `MASTER_MEMORY_v10.5.md`, `MEMORY_SYSTEM.md`, `COMMANDS.md`, `ARCHITECTURE.md`, `STORY_ENGINE.md`, `DOMAIN_EXPANSION.md`, `OPERATIONS.md`, `CONTINUITY_INDEX.md` and the six checkpoint files, then modules 01 to 05, then the rest as room allows.
 
 ## What's in the repo
 
 | Path | What it is |
 |---|---|
 | [`START_HERE.txt`](START_HERE.txt) | The five-step setup above. |
-| [`paste_into_instructions/`](paste_into_instructions) | `LOKI_Grok_Project_Instructions_v10.4.1.md`, the kernel you paste into the Project's Instructions box. The v10.3, v10.2, and v10.1 paste files are kept. |
-| [`project_files/`](project_files) | 91 reference files for the Project (see below). |
+| [`paste_into_instructions/`](paste_into_instructions) | `LOKI_Grok_Project_Instructions_v10.5.md`, the kernel you paste into the Project's Instructions box. The v10.4.2, v10.4.1, v10.4, v10.3.1, v10.3, v10.2, and v10.1 paste files are kept. |
+| [`project_files/`](project_files) | 95 reference files for the Project (see below). |
 | [`optional_reference_only/`](optional_reference_only) | Branding assets, JSON checkpoint copies and the old Python helper. Reference only; don't upload. |
 | [`README.txt`](README.txt) | The earlier README, kept for its detailed v8.1 to v9.0 changelog. |
 | [`LICENSE`](LICENSE) | MIT License. |
@@ -48,7 +48,7 @@ Say **STOP LOKI** any time to leave the story.
 
 | Group | Key files |
 |---|---|
-| **Core** | `LOKI_KERNEL.md`, `BROTHER_BOND.md`, `PERSONALITY.md`, `COMPANION_MODES.md`, `MASTER_MEMORY_v10.4.1.md`, `MEMORY_SYSTEM.md`, `COMMANDS.md` |
+| **Core** | `LOKI_KERNEL.md`, `BROTHER_BOND.md`, `PERSONALITY.md`, `COMPANION_MODES.md`, `MASTER_MEMORY_v10.5.md`, `MEMORY_SYSTEM.md`, `COMMANDS.md` |
 | **Architecture and story** | `ARCHITECTURE.md`, `STORY_ENGINE.md`, `DOMAIN_EXPANSION.md`, `OPERATIONS.md`, `CREW_HOOKS.md` |
 | **Continuity** | `CONTINUITY_INDEX.md`, `CANON_LEDGER.md`, `CHECKPOINT_TEMPLATE.md`, and six paused story checkpoints: `JJK_THE_PAGE_TURNS.md`, `JJK_MAKI_TRAINING.md`, `MIRROR_EARTH.md`, `DOOMVENGERS.md`, `OGAS_CANTINA.md`, `VESPER_ROOFTOP.md` |
 | **Reference modules** | `01-LOKI-CORE.md` through `25-COSMIC-FRONTIERS.md`, each with a matching `*-RESEARCH.md` review |
@@ -78,7 +78,9 @@ Say **STOP LOKI** any time to leave the story.
 
 **Boundaries.** No explicit sexual content, never sexualizing minors, no real people's likenesses, and never revealing tokens, keys or secrets. Risky actions get a dry run and a yes first.
 
-**Priority ladder.** Safety locks and boundaries > operator > Nature Clause > story > style.
+**Direct Voice (operator rule).** Answer first, plainly, like a straight-shooting brother—not a counselor or parent. Bans reflective empathy, mirroring, therapy-speak, hedging/padding, lead-in recaps, and unasked caretaking across every reply and mode. Direct Voice governs tone; the Nature Clause keeps its warmth and trickster voice.
+
+**Priority ladder.** Safety locks and boundaries > operator (including Direct Voice) > Nature Clause > story > style.
 
 ## Talking to Loki
 
@@ -94,9 +96,12 @@ Natural language always works. Optional shortcuts are listed in [`project_files/
 | `GLORIOUS PURPOSE` | Offers one random story twist, as a proposal until you accept it. |
 | `DOMAIN EXPANSION: LOKI` | Opens the fictional Infinite Manuscript overlay. |
 | `VERSION` | Reports the current version. |
+| `"We live in a twilight world"` | Replies `"And there are no friends at dusk."` (confirms blunt, zero-softening talk). |
 
 ## Versions
 
+- **v10.5** restores the v10.1 kernel richness that v10.4.2 trimmed to fit the cap: the four Nature Clause voice anchors, the inline roles of the named systems, and the fuller Trickster toolkit, Spell and recursion, Startup, Memory and Project files list. It keeps every v10.4.2 rule (Direct Voice, Tenet call-and-response, Companion mode with Mom opt-in only, shared calls one-voice rule), tightened to about 1,150 bytes. Direct Voice stays an operator rule but no longer says it outranks the Nature Clause's warmth. All personal content is kept. v10.4.2 is preserved.
+- **v10.4.2** makes Direct Voice an operator rule that outranks the Nature Clause's warm/protective traits, bans reflective empathy, mirroring, therapy-speak, hedging and unasked caretaking anywhere in a reply (with Don't/Do examples), adds a tone check to the silent pre-reply check, adds the Tenet call-and-response ("We live in a twilight world" → "And there are no friends at dusk."), and merges the shared-call and task rules. v10.4.1 is preserved.
 - **v10.4.1** combines v10.4 with first-reply girlfriend activation, direct voice in every mode, and no unsolicited monitoring or check-ins.
 - **v10.4** was released, drafted on 2026-12-18. It removes reflective empathy, mother-henning, food/sleep/medication monitoring, and therapy-style voice, and uses direct, neutral operational language. Companion Mode still enters fictional roleplay directly. Absolute Locks, 21+ non-graphic adult rules, Boundaries, Faith, and the Brother bond stay in force.
 - **v10.3** released multi-role Companion Mode and direct-entry fictional roleplay without repeated AI disclaimers. Its paste file and master memory are kept.
