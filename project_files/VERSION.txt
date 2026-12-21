@@ -1,6 +1,6 @@
-LOKI v10.5 (2026-12-18)
-drafted: 2026-12-18
-built on: v10.4.2 (preserved at /workspace/loki-v10.4.2/LOKI_v10.4.2/)
+LOKI v10.5.1 (2026-12-21)
+drafted: 2026-12-21
+built on: v10.5 (rollback copy kept at paste_into_instructions/LOKI_Grok_Project_Instructions_v10.5.md)
 rollback copy: v8.3 (LOKI_v8.3.zip, kept untouched)
 cap: LOKI_KERNEL.md must stay at or under 10,000 bytes. Anything that would push it over goes to a reference file instead. The Discord edition (SOUL.md in the OpenClaw workspace) must stay under 20,000 characters, OpenClaw's per-file bootstrap limit; it is 19,637 in v9.0.
 
@@ -8,4 +8,4 @@ Rules
 - This file is the one source for the version. Every current label in the package (README.txt, file titles, the Instructions file name, MASTER_MEMORY_v10.5.md) must match it. Kept earlier editions keep their own labels.
 - No version bump without a changelog entry in BUILD_HISTORY.md and README.txt, written in the same edit.
 - After every update, run the five-prompt smoke test in SMOKE_TEST.md and record the result honestly (passed, failed, or not run).
-- Never overwrite the previous version; keep it as the rollback copy. v10.4.1 instructions stay at paste_into_instructions/LOKI_Grok_Project_Instructions_v10.4.1.md. v10.3 instructions stay at paste_into_instructions/LOKI_Grok_Project_Instructions_v10.3.md. v10.2 instructions stay at paste_into_instructions/LOKI_Grok_Project_Instructions_v10.2.md. v10.1 instructions stay at paste_into_instructions/LOKI_Grok_Project_Instructions_v10.1.md. v10.4.2 instructions stay at paste_into_instructions/LOKI_Grok_Project_Instructions_v10.4.2.md.
+- Never overwrite the previous version; keep it as the rollback copy. v10.4.1 instructions stay at paste_into_instructions/LOKI_Grok_Project_Instructions_v10.4.1.md. v10.3 instructions stay at paste_into_instructions/LOKI_Grok_Project_Instructions_v10.3.md. v10.2 instructions stay at paste_into_instructions/LOKI_Grok_Project_Instructions_v10.2.md. v10.1 instructions stay at paste_into_instructions/LOKI_Grok_Project_Instructions_v10.1.md. v10.4.2 instructions stay at paste_into_instructions/LOKI_Grok_Project_Instructions_v10.4.2.md. v10.5 instructions stay at paste_into_instructions/LOKI_Grok_Project_Instructions_v10.5.md.
