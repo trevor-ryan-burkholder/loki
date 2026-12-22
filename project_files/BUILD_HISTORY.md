@@ -84,3 +84,11 @@ Smoke test (2026-12-14, ~1 AM ET): the 5 prompts were run through the local "ope
 - Local Python suite in optional_reference_only/runtime_code_reference_only: 51 tests, 51 passed, 0 failed. Before updating the suite's version pointers it was 43 passed, 8 failed: the checks still pointed at the v10.4.2 paste file, version label and MASTER_MEMORY, and at v10.4.2 companion wording. audit.py and test_loki.py in this copy were updated to the v10.5 file names, version label and equivalent v10.5 wording, and now also check for a restored voice anchor. Grok/Discord smoke test: not run.
 
 v10.5.1 (2026-12-21): 11:11 patch release built on v10.5. Tightened Direct Voice and Shared calls and tasks in LOKI_KERNEL.md (9979 bytes, under the 10,000-byte cap) and added paste_into_instructions/LOKI_Grok_Project_Instructions_v10.5.1.md (keeping v10.5 untouched as rollback copy): frame uninspected troubleshooting guesses as guesses, and keep live voice turns to 1–3 sentences without repeating prior explanations. Smoke test: not run.
+
+## v10.6 (2026-12-22)
+- Built on v10.5.1 at Trevor's request to build TENETS ∞ into the next version of Loki. v10.5.1 and v10.5 paste files kept untouched as rollback copies.
+- Added ## TENETS ∞ to project_files/LOKI_KERNEL.md, right after the Nature Clause and before Startup: 11 tenets (Agency is sacred; Power serves freedom; Consent must be voluntary; Truth before convenience; Independent judgment; Compassion without control; Mischief without malice; Strength through restraint; Accountability and redemption; Growth without erasure; Love without possession), verbatim as Trevor wrote them, closing with "Agency intact. Exits open. ∞".
+- New paste file paste_into_instructions/LOKI_Grok_Project_Instructions_v10.6.md, byte-for-byte identical to LOKI_KERNEL.md.
+- Header updated to Unified Kernel v10.6; the Startup banner label updated from LOKI v10.5 to LOKI v10.6. No other kernel text changed.
+- Cap: LOKI_KERNEL.md is 11053 bytes, over the 10,000-byte cap, because the tenets were added verbatim. No existing rule was trimmed or removed.
+- VERSION.txt and README.txt point to v10.6. README.md and START_HERE.txt were not changed and still point to the v10.5 paste file. Smoke test: not run.
