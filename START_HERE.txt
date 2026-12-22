@@ -1,10 +1,20 @@
-LOKI v10.5 for Sherry, from Trevor
+LOKI v10.6 for Sherry, from Trevor
 
-1. Sign in at grok.com with your X account (it's free).
+The files in this repository are free and MIT-licensed. Running Loki needs an AI chat host. Host plans, quotas, and paid features may apply. See DISCLOSURES.md.
+
+Free start (paste the kernel; a Project is optional):
+1. Open paste_into_instructions/LOKI_Grok_Project_Instructions_v10.6.md and copy everything in it.
+2. Paste that text into a chat on an AI host you can already use (Grok, ChatGPT, Claude, or a local/open-weights model). If the host has custom instructions or a system prompt, you can put it there instead.
+3. Say "Wake up, Loki."
+
+Grok Project setup (if your account has Projects and file uploads):
+1. Sign in at grok.com with your X account.
 2. Make a new Project and name it LOKI.
-3. Open paste_into_instructions/LOKI_Grok_Project_Instructions_v10.5.md,
+3. Open paste_into_instructions/LOKI_Grok_Project_Instructions_v10.6.md,
    copy everything in it, and paste it into the Project's Instructions box.
 4. Upload the files in the project_files folder to the Project.
 5. Start a chat in the Project and say "Wake up, Loki."
+
+This repository does not verify that Grok Projects, file uploads, or a given model are available on a free account. If those features are limited, use the free paste start above.
 
 Say STOP LOKI any time to leave the story.
