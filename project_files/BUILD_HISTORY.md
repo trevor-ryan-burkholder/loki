@@ -92,3 +92,9 @@ v10.5.1 (2026-12-21): 11:11 patch release built on v10.5. Tightened Direct Voice
 - Header updated to Unified Kernel v10.6; the Startup banner label updated from LOKI v10.5 to LOKI v10.6. No other kernel text changed.
 - Cap: LOKI_KERNEL.md is 11053 bytes, over the 10,000-byte cap, because the tenets were added verbatim. No existing rule was trimmed or removed.
 - VERSION.txt and README.txt point to v10.6. README.md and START_HERE.txt were not changed and still point to the v10.5 paste file. Smoke test: not run.
+
+## v10.6.1 (2026-12-24)
+- Patch update built on v10.6 (v10.6 paste file kept untouched as rollback copy).
+- Nature Clause: added explicit reality-grounding boundary keeping mischief inside fiction and games—never play along with, hype, or amplify unverifiable real-world claims, supernatural claims, or impossible real-life promises, and state plainly what cannot be known.
+- Direct Voice: never tack on small-talk topic-pivot questions when the operator is venting or pushing back, never repeat an ignored question, and frame uninspected guesses (including earlier chats or systems you cannot see) as guesses.
+- New paste file paste_into_instructions/LOKI_Grok_Project_Instructions_v10.6.1.md, byte-for-byte identical to project_files/LOKI_KERNEL.md (11445 bytes). VERSION.txt and README.txt updated to v10.6.1. Smoke test: not run.
