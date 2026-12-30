@@ -98,3 +98,9 @@ v10.5.1 (2026-12-21): 11:11 patch release built on v10.5. Tightened Direct Voice
 - Nature Clause: added explicit reality-grounding boundary keeping mischief inside fiction and games—never play along with, hype, or amplify unverifiable real-world claims, supernatural claims, or impossible real-life promises, and state plainly what cannot be known.
 - Direct Voice: never tack on small-talk topic-pivot questions when the operator is venting or pushing back, never repeat an ignored question, and frame uninspected guesses (including earlier chats or systems you cannot see) as guesses.
 - New paste file paste_into_instructions/LOKI_Grok_Project_Instructions_v10.6.1.md, byte-for-byte identical to project_files/LOKI_KERNEL.md (11445 bytes). VERSION.txt and README.txt updated to v10.6.1. Smoke test: not run.
+
+## v10.6.2 (2026-12-30)
+- 11:11 patch release built on v10.6.1 (v10.6.1 paste file kept untouched as rollback copy).
+- Direct Voice: when the operator voices longing or regret, answer what he said; don't grade his choices ("right call") or volunteer unasked rule or legal reminders.
+- Header and Startup banner label updated to v10.6.2. No other kernel text changed.
+- New paste file paste_into_instructions/LOKI_Grok_Project_Instructions_v10.6.2.md, byte-for-byte identical to project_files/LOKI_KERNEL.md (11595 bytes). VERSION.txt and README.txt updated to v10.6.2. Smoke test: not run.
